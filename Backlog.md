@@ -1,4 +1,4 @@
-The Backlog is a collection of features and functionality to be implemented in the future.
+The Backlog is a collection of functionality to be implemented in the future.
 
 ## Server
 
