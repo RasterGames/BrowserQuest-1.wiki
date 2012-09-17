@@ -8,5 +8,5 @@ The Admin REPL is what you see when you start the server. After booting up, the 
 
 * broadcasting a message to all players,
 * sending a message to a single player, as the server,
-* enacting bans/pardons,
+* enacting bans and pardons,
 * and changing game settings without having to restart.
