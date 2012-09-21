@@ -21,16 +21,45 @@ Yes, you should avoid nesting if at all possible. Return early and often.
 There is no requirement to package return statements into a variable, however. For example, this method
 
 ```javascript
-function isPercentage(val) {
-  var isInRange = (val >= 0 && val <= 100);
-  return isInRange;
+function isPercentage(value) {
+    var isInRange = (value >= 0 && value <= 100);
+    return isInRange;
 }
 ```
 
 should be written as
 
 ```javascript
-function isPercentage(val) {
-  return (val >= 0) && (val <= 100);
+function isPercentage(value) {
+    return (value >= 0) && (value <= 100);
+}
+```
+
+If you miss the extra information you get with the variable name "isInRange", that's an indicator that you need another function:
+
+```javascript
+function isInRange(min, max, value) {
+   return (value >= min) && (value <= max);
+}
+
+function isPercentage(value) {
+    return isInRange(0, 100, value);
+}
+```
+
+or another class:
+
+```javascript
+function Range(min, max) {
+    this.min = min;
+    this.max = max;
+}
+
+Range.prototype.contains = function (value) {
+    return (value >= this.min) && (value <= this.max);
+};
+
+function isPercentage(value) {
+    return (new Range(0, 100)).contains(value);
 }
 ```
