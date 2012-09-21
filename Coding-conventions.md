@@ -63,3 +63,11 @@ function isPercentage(value) {
     return (new Range(0, 100)).contains(value);
 }
 ```
+
+### Named closures
+
+Named closures are a good idea, but not required. Once again, use good judgement. If you don't name a closure where it makes sense to do so, someone may point it out during a review of your pull request.
+
+### Nested Closures
+
+Disregard the section on nested closures. While they may not always be optimal, and should be kept to a minimum, feel free to use them when it makes sense.
