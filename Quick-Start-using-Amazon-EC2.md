@@ -14,7 +14,7 @@ apt-get upgrade
 
 apt-get install -y curl build-essential pkg-config bison git npm nodejs
 
-git clone https://github.com/mozilla/BrowserQuest.git
+git clone https://github.com/browserquest/BrowserQuest.git
 
 npm install underscore log bison websocket websocket-server sanitizer memcache
 
