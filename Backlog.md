@@ -28,3 +28,7 @@ This feature revolves around enhancing map-related functionality, such as:
     * Player owned and operated shops
     * Hospitals
   * reforming terrain with digging, placing dirt/stone, irrigation, etc
+
+## Website
+
+The idea here is to...create a website for BrowserQuest :) Even browserquest.github.com would work for now.
