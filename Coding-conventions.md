@@ -13,3 +13,24 @@ It is not required that you put non-trivial conditional statements into variable
 ### Function length
 
 There is no requirement to keep functions under 10 lines. Functions should be as long as they need to be. In general, smaller functions are more desirable as they are indicative of good separation of concerns and aid reuse, but there is no maximum length.
+
+### Return statements
+
+Yes, you should avoid nesting if at all possible. Return early and often.
+
+There is no requirement to package return statements into a variable, however. For example, this method
+
+```javascript
+function isPercentage(val) {
+  var isInRange = (val >= 0 && val <= 100);
+  return isInRange;
+}
+```
+
+should be written as
+
+```javascript
+function isPercentage(val) {
+  return (val >= 0) && (val <= 100);
+}
+```
