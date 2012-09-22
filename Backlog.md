@@ -11,6 +11,10 @@ The Admin REPL is what you see when you start the server. After booting up, the 
 
 This is a server-only feature.
 
+## Documentation
+
+* Finish documenting the client and server javascript files.
+
 ## General UI Changes
 
 * Remove the area transition effect, so the player is generally centered onscreen when they move.
