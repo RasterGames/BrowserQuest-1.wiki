@@ -1,6 +1,13 @@
 Welcome to the BrowserQuest wiki!
 
-A quick start installation guide using Amazon EC2 hosting can be found here: [[Quick-Start-using-Amazon-EC2]]
+For Users and SysAdmins
+=======================
+
+* Quick start installation guide using Amazon EC2: [[Quick-Start-using-Amazon-EC2]]
+
+
+For Developers
+==============
 
 * [[Backlog]]
 * [[Coding Conventions]]
