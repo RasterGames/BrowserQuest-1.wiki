@@ -36,7 +36,11 @@
 
 * Checks Storage to see if user has already played.  If so, it shows the player name and picture instead of an input.
 
-* Sets up the Play button click handler.  Runs app.tryStartingGame when you click it!
+* Sets up the Play button click handler.  Runs app.tryStartingGame() when you click it!
+  * app.tryStartingGame() calls startGame() calls start()
+    * sets some server options. game.username (ie player-selected username) is set here. 
+    * calls this.game.run()
+
 
 * Adds an event listener to "touchstarted" event.  Not sure what the default behavior is, but this kills it.  Maybe to prevent scrolling or something?  TODO: Disable this and see what breaks.
 
