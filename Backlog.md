@@ -14,6 +14,9 @@ This is a server-only feature.
 ## Browser Support
 
 * Test with all of the major browsers, then summarise results on the front README.md page.
+* Find out if there's a workaround for the weird audio problems in Chromium (and Chrome?).
+  * From a very quick look with Chromium, the browser hangs seem to occur on some ogg files.
+  * Might be best to put this into an Issue instead of here.
 
 ## Documentation
 
