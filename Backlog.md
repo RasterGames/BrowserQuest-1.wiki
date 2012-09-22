@@ -14,6 +14,7 @@ This is a server-only feature.
 ## Documentation
 
 * Finish documenting the client and server javascript files.
+* Add good documentation for the Server bootstrap process.
 
 ## General UI Changes
 
