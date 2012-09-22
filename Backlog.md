@@ -11,6 +11,10 @@ The Admin REPL is what you see when you start the server. After booting up, the 
 
 This is a server-only feature.
 
+## Browser Support
+
+* Test with all of the major browsers, then summarise results on the front README.md page.
+
 ## Documentation
 
 * Finish documenting the client and server javascript files.
