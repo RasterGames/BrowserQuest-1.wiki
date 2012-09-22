@@ -10,11 +10,11 @@ For Developers
 ==============
 
 ## General info
-* [[Backlog]] - Our ToDo list (new ideas welcome, discussion via the mailing list)
-* [[Coding Conventions]]
+* [[Backlog]] - Our ToDo list (new ideas welcome, discussion via the mailing list).
+* [[Coding Conventions]] - The coding standards we intend to use.  Open to (sane) discussion. :)
 
 ## Overview
-* [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client
+* [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client.
 * [[Achievements]] - Has achievement related property list, the list of achievements, and info on how the methods are used.
 * [[Battle System]] - Mostly a stub, needs work.
 
