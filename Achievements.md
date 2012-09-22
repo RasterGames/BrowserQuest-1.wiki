@@ -1,3 +1,5 @@
+*Source file: [client/js/game.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/game.js)*
+
 Each achievement consists of an object defined in `initAchievements()` in `client/js/game.js`:
 * `id` -- `(number)`
 * `name` -- `(string)`Name of the achievement
