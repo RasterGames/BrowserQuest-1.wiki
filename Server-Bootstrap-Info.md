@@ -1,4 +1,4 @@
-*Info copied from the ParticleQuest Etherpage page [here](http://pad.p2pu.org/p/browserquest).*
+*Info copied from the ParticleQuest Etherpad [here](http://pad.p2pu.org/p/browserquest).*
 
 ### Initialization/World Setup
 
