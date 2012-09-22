@@ -1,4 +1,6 @@
-*client/js/bubble.js*
+*Source file: [client/js/bubble.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/bubble.js)*
+
+
 
 Class to represent a manager of `Bubble`s (Speech bubbles).  It handles the creation and destroying of speech bubbles.
 NOTE: Does not handle positioning
