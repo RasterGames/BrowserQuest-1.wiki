@@ -16,6 +16,7 @@ For Developers
 
 ## Overview
 * [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client.
+* [[Server Bootstrap Info]] - Mostly a stub, with info copied from the ParticleQuest Etherpad.
 * [[Achievements]] - Has achievement related property list, the list of achievements, and info on how the methods are used.
 * [[Battle System]] - Mostly a stub, needs work.
 
