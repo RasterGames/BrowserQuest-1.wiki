@@ -1,4 +1,4 @@
-*client/js/storage.js*
+*Source file: [client/js/storage.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/storage.js)*
 
 Class to handle local storage on the client side.
 
