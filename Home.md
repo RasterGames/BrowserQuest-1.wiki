@@ -20,16 +20,16 @@ For Developers
 
 ## Classes
 ### Client
-* [[App]]
-* [[Bubble]]
-* [[BubbleManager]]
-* [[Game]]
-* [[Storage]]
+* [[App]] - Property and method list done, with some good initial method descriptions.
+* [[Bubble]] - Property and method list done, with good method descriptions.
+* [[BubbleManager]] - Property and method list done, with good method descriptions.
+* [[Game]] - Stub only, needs work.
+* [[Storage]] - Initial property and method list done, some methods have descriptions.
 
 ### Server
-* [[Server]]
-* [[Connection]]
-* [[Player]]
+* [[Server]] - Initial property and method list done, needs more in-depth method info added.
+* [[Connection]] - Basic property and method list, needs work.
+* [[Player]] - Stub only, needs work.
 
 ## Undocumented javascript source files
 *(turning any of these into class docs, like those above, is encouraged)*
