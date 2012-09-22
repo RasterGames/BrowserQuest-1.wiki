@@ -31,10 +31,10 @@ For Developers
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
 
-## Undocumented javascript source files
+## Undocumented source code files
 *(turning any of these into class docs, like those above, is encouraged)*
 
-### Client
+### Client (Javascript)
 
 * [client/js/animation.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/animation.js)
 * [client/js/area.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/area.js)
@@ -71,7 +71,7 @@ For Developers
 * [client/js/util.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/util.js)
 * [client/js/warrior.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/warrior.js)
 
-### Server
+### Server (Node.js)
 
 * [server/js/area.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/area.js)
 * [server/js/character.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/character.js)
