@@ -12,6 +12,7 @@ For Developers
 ## General info
 * [[Backlog]] - Our ToDo list (new ideas welcome, discussion via the mailing list).
 * [[Coding Conventions]] - The coding standards we intend to use.  Open to (sane) discussion. :)
+* [OpenGameArt.org](http://opengameart.org/content/faq) - (Offsite link!) - Possibly useful source for further artwork.
 
 ## Overview
 * [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client.
