@@ -15,8 +15,8 @@ For Developers
 
 ## Overview
 * [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client
-* [[Achievements]]
-* [[Battle System]]
+* [[Achievements]] - Has achievement related property list, the list of achievements, and info on how the methods are used.
+* [[Battle System]] - Mostly a stub, needs work.
 
 ## Classes
 ### Client
