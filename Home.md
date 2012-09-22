@@ -32,6 +32,9 @@ For Developers
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
 
+Note - Communication between the client and server happens via gameclient.js (client side) which talks to gameserver.js (server side) using the messages and entity types defined in shared/gametypes.js.
+
+
 ## Undocumented source code files
 *(turning any of these into class docs, like those above, is encouraged)*
 
