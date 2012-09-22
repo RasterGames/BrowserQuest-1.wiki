@@ -9,10 +9,9 @@ For Users and SysAdmins
 For Developers
 ==============
 
-* [[Backlog]]
+## General info
+* [[Backlog]] - Our ToDo list (new ideas welcome, discussion via the mailing list)
 * [[Coding Conventions]]
-
-# How the code works
 
 ## Overview
 * [[Bootstrap process|Bootstrap]]
