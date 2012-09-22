@@ -40,6 +40,10 @@ This feature revolves around enhancing map-related functionality, such as:
     * Hospitals
   * reforming terrain with digging, placing dirt/stone, irrigation, etc
 
+## Optimisation
+
+* Get build.sh working again, so the client side javascript is streamlined.
+
 ## Website
 
 The idea here is to...create a website for BrowserQuest :) Even browserquest.github.com would work for now.
