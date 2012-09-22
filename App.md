@@ -1,4 +1,4 @@
-*client/js/app.js*
+*Source file: [client/js/app.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/app.js)*
 
 Class to represent the game application.  This class mainly deals with managing the various HTML/non-canvas elements throughout BrowserQuest, such as the parchments, buttons, etc.
 
