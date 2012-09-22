@@ -1,4 +1,4 @@
-*server/js/ws.js*
+*Source file: [server/js/ws.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/ws.js)*
 
 Abstract class for server objects
 
