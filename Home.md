@@ -14,7 +14,7 @@ For Developers
 * [[Coding Conventions]]
 
 ## Overview
-* [[Bootstrap process|Bootstrap]]
+* [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client
 * [[Achievements]]
 * [[Battle System]]
 
