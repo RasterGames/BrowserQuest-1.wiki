@@ -33,6 +33,7 @@ For Developers
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
 * [[character.js-(server)]] - Complete except for two methods. `forEachAttacker()` and `regen()` need to be filled in and two others (`attack` and `health`) need to be checked for accuracy. 
+* [[entities.js-(server)]] - Complete, `spawn()` and `despawn()` could probably use more clarification
 
 Note - Communication between the client and server happens via gameclient.js (client side) which talks to gameserver.js (server side) using the messages and entity types defined in shared/gametypes.js.
 
@@ -83,7 +84,6 @@ Note - Communication between the client and server happens via gameclient.js (cl
 * [server/js/checkpoint.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/checkpoint.js)
 * [server/js/chest.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/chest.js)
 * [server/js/chestarea.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/chestarea.js)
-* [server/js/entity.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/entity.js)
 * [server/js/format.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js)
 * [server/js/formulas.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/formulas.js)
 * [server/js/item.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/item.js)
