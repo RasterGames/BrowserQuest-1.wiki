@@ -1,6 +1,6 @@
 *Source file: [server/js/character.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/character.js)*
 
-Extends Entity.  An class extended by both the player and mob class. 
+Extends `entity`.  `character` is extended by both the player and mob class. 
 
 Properties
 ----------
