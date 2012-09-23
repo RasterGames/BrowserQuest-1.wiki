@@ -50,7 +50,58 @@ Methods
 
 * `forEachAttacker(callback)`
 
-
 **init(id, type, kind, x, y)**
 
-Calls to `entity` superclass, sets a random `orientation` to a random direction, creates an empty list of attackers, and sets target to null. 
+Calls to `entity` superclass, sets `orientation` to a random direction, creates an empty list of attackers, and sets target to null. 
+
+**getState()**
+
+Pulls the result from `_getBaseState` in `entity.js` and adds in the current orientation, the current target (if there is one), and returns it. 
+
+**resetHitPoints(maxHitPoints)**
+
+Resets `hitPoints` to be equal to `maxHitPoints`
+
+**regenHealthBy(value)**
+
+If `hitPoints` is less than `maxHitPoints`, add the passed value to `hitPoints`. Will not increase past `maxHitPoints`
+
+**hasFullHealth()**
+
+Returns whether character has full health with boolean
+
+**setTarget(entity)**
+
+Sets `target `to passed `entity`
+
+**clearTarget()**
+
+Resets `target` to `null`
+
+**hasTarget()**
+
+Returns whether character has a target with boolean
+
+**attack()**
+
+Sends message showing attack of current target (not 100% sure this is correct)
+
+**health()**
+
+Sends message showing current health (not 100% sure this is correct)
+
+**regen()**
+
+Not sure, needs to be filled in
+
+**addAttacker(entity)**
+
+Adds attacker to `attackers` array
+
+**removeAttacker(entity)**
+
+Removes attacker from `attackers` array
+
+**forEachAttacker(callback)**
+
+Not sure, needs to be filled in
