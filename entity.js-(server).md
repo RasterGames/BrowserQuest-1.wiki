@@ -4,7 +4,7 @@ Extends `class` in the /lib subdirectory.  `entity` is extended by both the char
 
 Properties
 ----------
-*`id` -- `[number]` Unique ID generated for this specific entity
+*`id` -- `[integer]` Unique ID generated for this specific entity
 
 *`type` -- `[Entities]` Uses one of the listed `Entities` types as defined by gametypes.js in the shared folder
 
