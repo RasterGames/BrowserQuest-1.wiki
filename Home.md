@@ -32,6 +32,7 @@ For Developers
 * [[Server]] - Initial property and method list done, needs more in-depth method info added.
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
+* [[Character]] - Stub only, needs work.
 
 Note - Communication between the client and server happens via gameclient.js (client side) which talks to gameserver.js (server side) using the messages and entity types defined in shared/gametypes.js.
 
@@ -79,7 +80,6 @@ Note - Communication between the client and server happens via gameclient.js (cl
 ### Server (Node.js)
 
 * [server/js/area.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/area.js)
-* [server/js/character.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/character.js)
 * [server/js/checkpoint.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/checkpoint.js)
 * [server/js/chest.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/chest.js)
 * [server/js/chestarea.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/chestarea.js)
