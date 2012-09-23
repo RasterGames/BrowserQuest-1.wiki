@@ -32,7 +32,7 @@ For Developers
 * [[Server]] - Initial property and method list done, needs more in-depth method info added.
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
-* [[Character]] - Complete except for two methods. `forEachAttacker()` and `regen()` need to be filled in and two others (`attack` and `health`) need to be checked for accuracy. 
+* [[character.js-(server)]] - Complete except for two methods. `forEachAttacker()` and `regen()` need to be filled in and two others (`attack` and `health`) need to be checked for accuracy. 
 
 Note - Communication between the client and server happens via gameclient.js (client side) which talks to gameserver.js (server side) using the messages and entity types defined in shared/gametypes.js.
 
