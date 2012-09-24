@@ -1,4 +1,4 @@
-*Source file: [server/js/map.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/map.js)*
+*Source file: [server/js/area.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/area.js)*
 
 Extends `class` in the /lib subdirectory. 
 
@@ -22,11 +22,7 @@ Properties
 
 Methods
 -------
-* `init(filepath)`
-
-* `initMap(map)`
-
-* `ready(f)`
+* `init(id, x, y, width, height, world)`
 
 * `_getRandomPositionInsideArea()`
 
@@ -42,17 +38,7 @@ Methods
 
 * `onEmpty(callback)`
 
-**init(filepath)**
-
-Loads the JSON map file to a string if it exists, then calls `initMap(map)`
-
-**initMap(map)**
-
-Pulls in JSON info to local variables, such as width, height, collisions, etc. 
-
-**ready(f)**
-
-Sets the map to ready and loaded
+**init(id, x, y, width, height, world)**
 
 **_getRandomPositionInsideArea()**
 
