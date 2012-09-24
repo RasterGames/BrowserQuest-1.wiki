@@ -6,6 +6,10 @@ For Users and SysAdmins
 * [[Quick-Start-using-Amazon-EC2]] - Quick start installation guide using Amazon EC2.
 * [[Setup-For-Separate-Client-And-Server]] - How to configure BrowerQuest for separate client and Node.js backend servers.
 
+### BrowserQuest Maps
+* [Scale 1: Mobile (2752x5024)](http://justinclift.fedorapeople.org/browserquest/browserquest_fullmap_scale1.png) ~12.2 MB. ([mirror](http://mirror.salasaga.org/browserquest/maps/browserquest_fullmap_scale1.png))
+* [Scale 2: Desktop (5504x10048)](http://justinclift.fedorapeople.org/browserquest/browserquest_fullmap_scale2.png) ~34.47 MB. ([mirror](http://mirror.salasaga.org/browserquest/maps/browserquest_fullmap_scale2.png))
+
 
 For Developers
 ==============
