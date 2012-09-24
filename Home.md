@@ -32,6 +32,7 @@ For Developers
 * [[Server]] - Initial property and method list done, needs more in-depth method info added.
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
+* [[area.js-(server)]] - Properties and methods filled in, need details added for each method
 * [[character.js-(server)]] - Complete except for two methods. `forEachAttacker()` and `regen()` need to be filled in and two others (`attack` and `health`) need to be checked for accuracy. 
 * [[entity.js-(server)]] - Complete, `spawn()` and `despawn()` could probably use more clarification
 
@@ -80,7 +81,6 @@ Note - Communication between the client and server happens via gameclient.js (cl
 
 ### Server (Node.js)
 
-* [server/js/area.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/area.js)
 * [server/js/checkpoint.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/checkpoint.js)
 * [server/js/chest.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/chest.js)
 * [server/js/chestarea.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/chestarea.js)
