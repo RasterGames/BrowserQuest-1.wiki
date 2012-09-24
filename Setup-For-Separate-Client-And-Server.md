@@ -65,9 +65,9 @@ Next, copy the "shared" directory from the root of the git repo, into the "clien
 
     $ cp -r shared client/
 
-You can now serve the client/ subdirectory using your choice of server software (ie NginX, Apache, lighttpd), or use the included start_dev_client.js script (very basic).
+You can now serve the client/ subdirectory using your choice of server software (ie NginX, Apache, lighttpd).  A simpler approach (though not rugged) is to use the included start_dev_client.js script, running it from the root of your BrowserQuest repo:
 
-    $ node start_dev_client.js
+    $ node bin/start_dev_client.js
     BrowserQuest client server started on port 8080
 
 No warning messages should be displayed.
