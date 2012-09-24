@@ -3,7 +3,8 @@ Welcome to the BrowserQuest wiki!
 For Users and SysAdmins
 =======================
 
-* Quick start installation guide using Amazon EC2: [[Quick-Start-using-Amazon-EC2]]
+* [[Quick-Start-using-Amazon-EC2]] - Quick start installation guide using Amazon EC2.
+* [[Setup-For-Separate-Client-And-Server]] - How to configure BrowerQuest for separate client and Node.js backend servers.
 
 
 For Developers
@@ -32,9 +33,9 @@ For Developers
 * [[Server]] - Initial property and method list done, needs more in-depth method info added.
 * [[Connection]] - Basic property and method list, needs work.
 * [[Player]] - Stub only, needs work.
-* [[area.js-(server)]] - Properties and methods filled in, need details added for each method
+* [[area.js-(server)]] - Properties and methods filled in, need details added for each method.
 * [[character.js-(server)]] - Complete except for two methods. `forEachAttacker()` and `regen()` need to be filled in and two others (`attack` and `health`) need to be checked for accuracy. 
-* [[entity.js-(server)]] - Complete, `spawn()` and `despawn()` could probably use more clarification
+* [[entity.js-(server)]] - Complete, `spawn()` and `despawn()` could probably use more clarification.
 
 Note - Communication between the client and server happens via gameclient.js (client side) which talks to gameserver.js (server side) using the messages and entity types defined in shared/gametypes.js.
 
