@@ -1,0 +1,2 @@
+* [Design Patterns of Successful Role-Playing Games](http://legendaryquest.netfirms.com/books/Patterns.zip) - 272 pages.  But seems like worth a skim.
+* [OpenGameArt.org](http://opengameart.org/content/faq) - Possibly useful source for further artwork.
