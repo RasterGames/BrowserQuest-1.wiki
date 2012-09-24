@@ -22,9 +22,11 @@ Properties
 
 Methods
 -------
-* `init(id, x, y, width, height, world)`
+* `init(filepath)`
 
+* `initMap(map)`
 
+* `ready(f)`
 
 * `_getRandomPositionInsideArea()`
 
@@ -40,7 +42,17 @@ Methods
 
 * `onEmpty(callback)`
 
-**init(id, x, y, width, height, world)**
+**init(filepath)**
+
+Loads the JSON map file to a string if it exists, then calls `initMap(map)`
+
+**initMap(map)**
+
+Pulls in JSON info to local variables, such as width, height, collisions, etc. 
+
+**ready(f)**
+
+Sets the map to ready and loaded
 
 **_getRandomPositionInsideArea()**
 
