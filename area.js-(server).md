@@ -14,11 +14,11 @@ Properties
 
 *`height` -- `[number]`
 
-*`world` -- 
+*`world` -- `[world]`
 
-*`entities` -- [array]
+*`entities` -- `[array]`
 
-*`hasCompletelyRespawned` -- [boolean]
+*`hasCompletelyRespawned` -- `[boolean]`
 
 Methods
 -------
