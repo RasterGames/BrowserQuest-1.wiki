@@ -1,11 +1,11 @@
 ## Intro
-The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/) v0.5.1. The output of this software is used in the [tools/maps section](https://github.com/browserquest/BrowserQuest/tree/master/tools/maps). The tmx file generated needs to be "all XML" to be handled by the export functions. Indeed tiled map editor can either generate (see software preferences):
+The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/) v0.5.1. The output of this software is used in the [tools/maps section](https://github.com/browserquest/BrowserQuest/tree/master/tools/maps). At that time (and thus in the export scripy), the tmx file was "all XML" (or was chosen to be so to facilitate data processing). But files are really big and by default some of the element are filled with a binary blob. Tiled map editor can either generate (see software preferences):
 * XML (big files, interpreted by the export script);
 * XML w/ base64 blobs (not handled);
 * XML w/ base64 gzipped blobs (not handled);
 * XML w/ base64 zlib zipped blobs (not handled);
 * csv files (not handled).
-The gzipped versions can be 300 times smaller than their 100✔ XML counterpart, yet to this day the only format handled is the all XML. Make sure the "saving" settings are right in order to be able to export the maps.
+The gzipped versions can be 300 times smaller than their XML counterpart, yet to this day the only format handled is the all XML. Make sure the "saving" settings are right in order to be able to export the maps.
 
 ## Layer types
 In tiled map editor, there are mainly two types of object layers that can be superimposed: areas and tiles.
