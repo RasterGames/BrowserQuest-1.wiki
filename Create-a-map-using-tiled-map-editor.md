@@ -1,17 +1,40 @@
-# Intro
+## Intro
 The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/) v0.5.1. The output of this software is used in the [tools/maps section](https://github.com/browserquest/BrowserQuest/tree/master/tools/maps). The tmx file generated needs to be "all XML" to be handled by the export functions. Indeed tiled map editor can either generate (see software preferences):
 * XML (big files, interpreted by the export script);
 * XML w/ base64 blobs (not handled);
 * XML w/ base64 gzipped blobs (not handled);
 * XML w/ base64 zlib zipped blobs (not handled);
 * csv files (not handled).
-The gzipped versions can be 300 times smaller than their 100% XML counterpart, yet to this day the only format handled is the all XML. Make sure the "saving" settings are right in order to be able to export the maps.
+The gzipped versions can be 300 times smaller than their 100✔ XML counterpart, yet to this day the only format handled is the all XML. Make sure the "saving" settings are right in order to be able to export the maps.
 
-# Layer types
+## Layer types
 In tiled map editor, there are mainly two types of object layers that can be superimposed: areas and tiles.
 * ![Areas](http://img202.imageshack.us/img202/7351/areasg.png) ← Areas
-* ![tiles](http://img716.imageshack.us/img716/6849/tilesd.png) ← Tiles
+* ![Tiles](http://img716.imageshack.us/img716/6849/tilesd.png) ← Tiles
 The meaning of each layer (and each object in each layer) is dictated by some info added in the file.
-## Layer export
-After JSON export, only the "ticked" layers -or at least only the ticked tiled layers TODO, verify) will be integrated in the exported map. Here is a list of layers and whether or not they were ticked in the map provided by the designers :
-* 
+
+## Layer names
+A map should have the following layers (see [processmap.js](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/processmap.js)):
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) checkpoints
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) music
+* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) blocking
+* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) plateau
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) roaming
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) doors
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) chestareas
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) chests
+* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
+* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) Terrain (a variety of sprites and landscape tiles), only the ticked (✔) layers will be included in the final map
+* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) don't remove this layer 
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) mobile zones ← ???
+
+The following layers seem to be used for the developer's convenience, but are not exported to the game :
+* [area](http://img202.imageshack.us/img202/7351/areasg.png) zones ← used to see screens in the map editor
+* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) portals ← used to see portal doors in the map editor
+
+## Tilesheets
+The map editor uses tilesheets to associate with every tile you select a certain pixel set. The tilesheet are linked to the map by means of a relative path. The original maps will use :
+* [tools/maps/tmx/mobset.png](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/tmx/mobset.png) → relative path: mobset.png
+* [client/img/1/tilesheet.png](https://github.com/browserquest/BrowserQuest/blob/master/client/img/1/tilesheet.png) → relative path: ../../../client/img/1/tilesheet.png
+Whereas mobset is not necessary (yet see below the use of the 'entities' layer), it is crucial that the tilesheet (called tilesheet) is indeed the same as the one in the above directory.
+
