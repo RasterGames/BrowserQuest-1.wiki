@@ -9,6 +9,7 @@ For Users and SysAdmins
 ### BrowserQuest Maps
 * [Scale 1: Mobile (2752x5024)](http://justinclift.fedorapeople.org/browserquest/browserquest_fullmap_scale1.png) ~12.2 MB. ([mirror](http://mirror.salasaga.org/browserquest/maps/browserquest_fullmap_scale1.png))
 * [Scale 2: Desktop (5504x10048)](http://justinclift.fedorapeople.org/browserquest/browserquest_fullmap_scale2.png) ~34.47 MB. ([mirror](http://mirror.salasaga.org/browserquest/maps/browserquest_fullmap_scale2.png))
+* [[Create a map using Tiled Map Editor]]
 
 
 For Developers
