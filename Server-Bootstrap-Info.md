@@ -13,6 +13,8 @@
 * staticEntities: {"1305":"spectre", ... "2997":"deathknight","3191":"eye","3251":"skeleton". ...
 * tilesize: 16px.
 
+Many of these information can be specified directly in [Tiled Map Editor](http://www.mapeditor.org/) which has been used by designers to create the map. See [[Create a map using Tiled Map Editor]].
+
 [server/js/worldserver.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/worldserver.js) reads this file and sets up all the entities
 
 ### Initial Position
