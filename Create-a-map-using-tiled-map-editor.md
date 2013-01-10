@@ -47,10 +47,10 @@ The **nb** property says how many enemies should be added. (NB: there might be l
 ## Doors
 (To verify…)
 This type of zone is pretty self-explanatory. Each door teleports the user to another spot in the map, thanks to its properties :
-* cx: ?? (coordinates)
-* cy: ?? (coordinates)
-*  o: ?? (char)
-*  x: coordinates → x of the tile where the user is to go after going through the door
-*  y: coordinates → y of the tile where the user is to go after going through the door
+* cx: camera position → (coordinates)
+* cy: camera position → (coordinates)
+*  o: orientation → 'u' up, 'd' down, 'l' left, 'r' right
+*  x: exit position → (coordinates)
+*  y: exitposition → (coordinates)
 
 
