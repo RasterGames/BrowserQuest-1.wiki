@@ -9,28 +9,28 @@ The gzipped versions can be 300 times smaller than their 100✔ XML counterpart,
 
 ## Layer types
 In tiled map editor, there are mainly two types of object layers that can be superimposed: areas and tiles.
-* ![Areas](http://img202.imageshack.us/img202/7351/areasg.png) ← Areas
+* ![Areas](http://img202.imageshack.us/img202/7351/areasg.png) ← Areas/Objects
 * ![Tiles](http://img716.imageshack.us/img716/6849/tilesd.png) ← Tiles
 The meaning of each layer (and each object in each layer) is dictated by some info added in the file.
 
 ## Layer names
 A map should have the following layers (see [processmap.js](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/processmap.js)):
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) checkpoints
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) music
-* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) blocking
-* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) plateau
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) roaming
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) doors
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) chestareas
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) chests
-* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
-* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) Terrain (a variety of sprites and landscape tiles), only the ticked (✔) layers will be included in the final map
-* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) don't remove this layer 
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) mobile zones ← ???
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) checkpoints
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) music
+* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) blocking
+* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) plateau
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) roaming
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) doors
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) chestareas
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) chests
+* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
+* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) Terrain (a variety of sprites and landscape tiles), only the ticked (✔) layers will be included in the final map
+* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) don't remove this layer 
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) mobile zones ← ???
 
 The following layers seem to be used for the developer's convenience, but are not exported to the game :
-* [area](http://img202.imageshack.us/img202/7351/areasg.png) zones ← used to see screens in the map editor
-* [tile](http://img716.imageshack.us/img716/6849/tilesd.png) portals ← used to see portal doors in the map editor
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) zones ← used to see screens in the map editor
+* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) portals ← used to see portal doors in the map editor
 
 ## Tilesheets
 The map editor uses tilesheets to associate with every tile you select a certain pixel set. The tilesheet are linked to the map by means of a relative path. The original maps will use :
