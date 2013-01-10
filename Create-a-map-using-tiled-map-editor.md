@@ -10,6 +10,7 @@ The gzipped versions can be 300 times smaller than their 100✔ XML counterpart,
 ## Layer types
 In tiled map editor, there are mainly two types of object layers that can be superimposed: areas and tiles.
 * ![Areas](http://img202.imageshack.us/img202/7351/areasg.png) ← Areas/Objects
+Areas can store various information (right-click on a given area to get its properties). The default properties are name, type, position (x,y) and size (height, width). The user then can create _ad hoc_ properties, giving them name and value.
 * ![Tiles](http://img716.imageshack.us/img716/6849/tilesd.png) ← Tiles
 The meaning of each layer (and each object in each layer) is dictated by some info added in the file.
 
@@ -37,4 +38,19 @@ The map editor uses tilesheets to associate with every tile you select a certain
 * [tools/maps/tmx/mobset.png](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/tmx/mobset.png) → relative path: mobset.png
 * [client/img/1/tilesheet.png](https://github.com/browserquest/BrowserQuest/blob/master/client/img/1/tilesheet.png) → relative path: ../../../client/img/1/tilesheet.png
 Whereas mobset is not necessary (yet see below the use of the 'entities' layer), it is crucial that the tilesheet (called tilesheet) is indeed the same as the one in the above directory.
+
+## Roaming
+This is used to create zones of "roaming" enemies. They will be placed randomly in the area, and behave according to their class.
+The **type** of the area will bear the name of the class of "mob" to place in the zone.
+The **nb** property says how many enemies should be added. (NB: there might be limits regarding the density of population in the area, haven't checked that yet…)
+
+## Doors
+(To verify…)
+This type of zone is pretty self-explanatory. Each door teleports the user to another spot in the map, thanks to its properties :
+* cx: ?? (coordinates)
+* cy: ?? (coordinates)
+*  o: ?? (char)
+*  x: coordinates → x of the tile where the user is to go after going through the door
+*  y: coordinates → y of the tile where the user is to go after going through the door
+
 
