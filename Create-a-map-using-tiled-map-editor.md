@@ -26,10 +26,10 @@ A map should have the following layers (see [processmap.js](https://github.com/b
 * ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
 * ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) Terrain (a variety of sprites and landscape tiles), only the ticked (✔) layers will be included in the final map
 * ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) don't remove this layer 
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) mobile zones ← ???
 
 The following layers seem to be used for the developer's convenience, but are not exported to the game :
 * ![area](http://img202.imageshack.us/img202/7351/areasg.png) zones ← used to see screens in the map editor
+* ![area](http://img202.imageshack.us/img202/7351/areasg.png) mobile zones ← ???
 * ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) portals ← used to see portal doors in the map editor
 
 ## Tilesheets
