@@ -38,10 +38,11 @@ The map editor uses tilesheets to associate with every tile you select a certain
 * [tools/maps/tmx/mobset.png](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/tmx/mobset.png) → relative path: mobset.png
 * [client/img/1/tilesheet.png](https://github.com/browserquest/BrowserQuest/blob/master/client/img/1/tilesheet.png) → relative path: ../../../client/img/1/tilesheet.png
 Whereas mobset is not necessary (yet see below the use of the 'entities' layer), it is crucial that the tilesheet (called tilesheet) is indeed the same as the one in the above directory.
+
 ###Tile properties
 Each tile of each tilesheet in Tile Map Editor can be assigned a set of attributes. Depending on the concerned tilesheet, the set of attributes is different.
-1. mobset: Whether they are NPC or items, every tile in the mobset is assigned a "type" property. The name will be reused afterwards in the code to define the sprite associated and the properties of the object (NPC or item).
-2. tilesheet: terrain tiles can have various properties (valueless attributes)
+**Mobset**: Whether they are NPC or items, every tile in the mobset is assigned a "type" property. The name will be reused afterwards in the code to define the sprite associated and the properties of the object (NPC or item).
+**Tilesheet**: terrain tiles can have various properties (valueless attributes)
 * none : user can tread on the tile;
 * 'c' → closed(?): for walls and other sprites which block the player;
 * 'v' → visible(?): the user can share the tile with the object, but the object will remain visible over the player (typically used to allow the player to walk behind the top of the trees or houses).
