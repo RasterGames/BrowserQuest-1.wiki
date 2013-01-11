@@ -41,7 +41,9 @@ Whereas mobset is not necessary (yet see below the use of the 'entities' layer),
 
 ###Tile properties
 Each tile of each tilesheet in Tile Map Editor can be assigned a set of attributes. Depending on the concerned tilesheet, the set of attributes is different.
+
 **Mobset**: Whether they are NPC or items, every tile in the mobset is assigned a "type" property. The name will be reused afterwards in the code to define the sprite associated and the properties of the object (NPC or item).
+
 **Tilesheet**: terrain tiles can have various properties (valueless attributes)
 * none : user can tread on the tile;
 * 'c' → closed(?): for walls and other sprites which block the player;
