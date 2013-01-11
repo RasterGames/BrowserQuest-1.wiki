@@ -51,7 +51,9 @@ Each tile of each tilesheet in Tile Map Editor can be assigned a set of attribut
 
 ## Roaming
 This is used to create zones of "roaming" enemies. They will be placed randomly in the area, and behave according to their class.
+
 The **type** of the area will bear the name of the class of "mob" to place in the zone.
+
 The **nb** property says how many enemies should be added. (NB: there might be limits regarding the density of population in the area, haven't checked that yet…)
 
 ## Doors
