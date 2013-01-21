@@ -23,7 +23,7 @@ For Developers
 A series of short descriptions of how to extend the game. They cannot replace the rest of the documentation, but might get you going a bit faster…
 These guides are probably not exhaustive and should probably be extended
 * [[Create a map using Tiled Map Editor]] - some infos about maps and Tiled Map Editor
-* [[How to add an item|Add an item]] - add an item to the game
+* [[Add an item|How to add an item]] - add an item to the game
 
 ## Overview
 * [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client.
