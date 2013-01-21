@@ -49,19 +49,25 @@ The new kind thus created is «Types.Entities.ROSETTASTONE».
 The variable `kinds` holds the different types of objects (`"player"`, `"mob"`, `"weapon"`, `"armor"`, `"object"`, `"npc"`), add your item to the kinds.
 e.g.: `rosettastone: [Types.Entities.ROSETTASTONE, "object"],`
 
+**NB:** This is where you associate the name of the sprite with the code. If we consider rosettastone to be the name of the item, the linked files will be `'item-'+name` (cf. [/client/js/item.js](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/item.js#L26)). Since here we worked the other way around, we need to strip "item-" and ".png" from the file names to get the item kind we have to use.
+
 You can further describe your object by adding it to the disposable list of expandable items for instance:
-`Types.isExpendableItem = function(kind) {
-    return Types.isHealingItem(kind)
-        || kind === Types.Entities.FIREPOTION
-        || kind === Types.Entities.CAKE
-        || kind === Types.Entities.ROSETTASTONE;
-};`
+`Types.isExpendableItem = function(kind) {`
+`    return Types.isHealingItem(kind)`
+`        || kind === Types.Entities.FIREPOTION`
+`        || kind === Types.Entities.CAKE`
+`        || kind === Types.Entities.ROSETTASTONE;`
+`};`
 
 ### Define the item's behavior
-This is done in [client/js/item.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/item.js).
+This is done in [client/js/items.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/items.js).
 
 There are different kinds of items:
 * `"weapon"` → changes the user's weapon upon loot;
 * `"armor"` → changes the user's armor upon loot;
-* `"object"` → a healing object (in most cases).
+* `"object"` → other (see [/shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js) for subtypes of other objects).
+
+The init() behavior, containing a constructor and the loot message has to be defined, but the behavior upon loot [can also be specified](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/items.js#L104).
+
+
 
