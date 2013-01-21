@@ -18,6 +18,30 @@ The content of this file is as follows…
 ![The example of the cake](http://www.imagesup.net/?di=16135877389615)
 The content of the file is pretty straightforward, except the offset. The image produced will be put on a tile [[on the map|Create a map using Tiled Map Editor]]. The "row" will indicate the row (0: first, 1: second) whose top left corner will be put on the top left corner of the tile it is associated with. For sprites bigger than a tile, it is therefore necessary to specify an offset to know where is situated the tile supporting the item. The offset will tell how many pixels and in which direction the whole row should be moved. This tile will be the one the user will have to loot in order to collect the object (active tile in the above figure).
 
+### Add it to the list of sprites
+To do so, a link has to the .json file you just created must be added to [client/js/sprites.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/sprites.js).
+e.g.: add line `'text!../sprites/item-rosettastone.json','
+
 ### Add it to the map
 To add the item to the map it should be added under the form of a 16x16 tile to the mobset.png used to edit the map and a [[type property|Create a map using Tiled Map Editor]] should be added to this tile, containing the name of the item (without item).
+
 e.g.: type → rosettastone in our example. You then can add it like any other item.
+
+### [client/js/renderer.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/renderer.js)
+In this file you can add extra rendering info. For instance, on [line 381](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/renderer.js#L381), all entities but the cake are added sparks : `if(entity instanceof Item && entity.kind !== Types.Entities.CAKE) {[…]}`.
+
+##Add it to the game
+There are several steps in order to include the item in the game.
+
+### [client/js/entityfactory.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/entityfactory.js)
+This is the file that processes the list of entities of the map and decides associates them to a given kind.
+
+In the items section of the file, add your entity. E.g.:
+`    EntityFactory.builders[Types.Entities.ROSETTASTONE] = function(id){
+
+		return new Items.RosettaStone(id);
+
+	}`
+The new kind thus created is «Types.Entities.ROSETTASTONE».
+
+### [client/js/entityfactory.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/entityfactory.js)
