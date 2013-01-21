@@ -9,11 +9,11 @@ Every sprite in the game is present in three sizes conveniently put into the fol
 To keep inline with the visual style of the game, instead of drawing big sprites and then reducing them, one should create the sprites for the smallest map and enlarge them (with no extrapolation whatsoever).
 
 ### Create the image for your sprite
-This should be a png file with transparent background containing all the "states" for your object's animations in a line. Each animation (action) is a line. The name of the png file should be explicit.
+This should be a png file with transparent background containing all the "states" for your object's animations in a line. Each animation (action) is a line. The name of the png file should be explicit **and start with _item_** (see below).
 e.g.: item-rosettastone.png
 
 ## Define the rendering of the sprite
-This should be done by creating a .json file to the name of your item in the folder [client/sprites](https://github.com/browserquest/BrowserQuest/tree/master/client/sprites). In our example, we will call it « item-rosettastone.json ».
+This should be done by creating a .json file with the same name as the sprite in the folder [client/sprites](https://github.com/browserquest/BrowserQuest/tree/master/client/sprites). In our example, our sprite was called « item-rosettastone.png » we will thus call it « item-rosettastone.json ».
 The content of this file is as follows…
 ![The example of the cake](http://www.imagesup.net/?di=16135877389615)
 The content of the file is pretty straightforward, except the offset. The image produced will be put on a tile [[on the map|Create a map using Tiled Map Editor]]. The "row" will indicate the row (0: first, 1: second) whose top left corner will be put on the top left corner of the tile it is associated with. For sprites bigger than a tile, it is therefore necessary to specify an offset to know where is situated the tile supporting the item. The offset will tell how many pixels and in which direction the whole row should be moved. This tile will be the one the user will have to loot in order to collect the object (active tile in the above figure).
@@ -34,6 +34,24 @@ See below for explanation of `Types.Entities.CAKE.`
 ##Add it to the game
 There are several steps in order to include the item in the game.
 
+### Define the entity and the kind of item
+[/shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js) holds the taxonomy of entities in the game.
+
+First of all you need to provide an ID for the type of entity: in variable Types.Entities, you have to define the entity you will use and associate an integer constant to it (see [gametype.js l.61](https://github.com/browserquest/BrowserQuest/blob/1579f13ac8cd0e0486fd09115cbe10ce8d3ae6d8/shared/js/gametypes.js#L61)).
+
+Then, the variable `kinds` will make the link between your sprite and the entity. It also holds the different types of objects (`"player"`, `"mob"`, `"weapon"`, `"armor"`, `"object"`, `"npc"`), add your item to the kinds.
+e.g.: `rosettastone: [Types.Entities.ROSETTASTONE, "object"],`
+
+**NB:** This is where you associate the name of the sprite with the code. In this file the method used to enforce the `'item-'+name` pattern is defined (cf. [/client/js/item.js](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/item.js#L26)).
+
+You can further describe your object by adding it to the list of expandable items for instance:
+`Types.isExpendableItem = function(kind) {`
+`    return Types.isHealingItem(kind)`
+`        || kind === Types.Entities.FIREPOTION`
+`        || kind === Types.Entities.CAKE`
+`        || kind === Types.Entities.ROSETTASTONE;`
+`};`
+
 ### [client/js/entityfactory.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/entityfactory.js)
 This is the file that processes the list of entities of the map and decides associates them to a given kind.
 
@@ -41,23 +59,7 @@ In the items section of the file, add your entity. E.g.:
 `    EntityFactory.builders[Types.Entities.ROSETTASTONE] = function(id){
 		return new Items.RosettaStone(id);
 	}`
-The new kind thus created is «Types.Entities.ROSETTASTONE».
-
-### Define the kind of item
-[/shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js) holds the taxonomy of entities in the game.
-
-The variable `kinds` holds the different types of objects (`"player"`, `"mob"`, `"weapon"`, `"armor"`, `"object"`, `"npc"`), add your item to the kinds.
-e.g.: `rosettastone: [Types.Entities.ROSETTASTONE, "object"],`
-
-**NB:** This is where you associate the name of the sprite with the code. If we consider rosettastone to be the name of the item, the linked files will be `'item-'+name` (cf. [/client/js/item.js](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/item.js#L26)). Since here we worked the other way around, we need to strip "item-" and ".png" from the file names to get the item kind we have to use.
-
-You can further describe your object by adding it to the disposable list of expandable items for instance:
-`Types.isExpendableItem = function(kind) {`
-`    return Types.isHealingItem(kind)`
-`        || kind === Types.Entities.FIREPOTION`
-`        || kind === Types.Entities.CAKE`
-`        || kind === Types.Entities.ROSETTASTONE;`
-`};`
+This associate to the entity «Types.Entities.ROSETTASTONE» a builder
 
 ### Define the item's behavior
 This is done in [client/js/items.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/items.js).
