@@ -69,5 +69,7 @@ There are different kinds of items:
 
 The init() behavior, containing a constructor and the loot message has to be defined, but the behavior upon loot [can also be specified](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/items.js#L104).
 
+###Effectively add the item to the game
+In [/client/js/game.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/game.js), add your sprite to [`this.spriteNames`](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/game.js#L66). In the examples above our spritename is `item-rosettastone`.
 
-
+In this file, you can also [[associate an achievement|How to add an achievement]] to the item or add a silhouette to it.
