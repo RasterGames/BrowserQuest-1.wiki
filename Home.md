@@ -9,7 +9,6 @@ For Users and SysAdmins
 ### BrowserQuest Maps
 * [Scale 1: Mobile (2752x5024)](http://justinclift.fedorapeople.org/browserquest/browserquest_fullmap_scale1.png) ~12.2 MB. ([mirror](http://mirror.salasaga.org/browserquest/maps/browserquest_fullmap_scale1.png))
 * [Scale 2: Desktop (5504x10048)](http://justinclift.fedorapeople.org/browserquest/browserquest_fullmap_scale2.png) ~34.47 MB. ([mirror](http://mirror.salasaga.org/browserquest/maps/browserquest_fullmap_scale2.png))
-* [[Create a map using Tiled Map Editor]]
 
 
 For Developers
@@ -19,6 +18,12 @@ For Developers
 * [[Backlog]] - Our ToDo list (new ideas welcome, discussion via the mailing list).
 * [[Coding Conventions]] - The coding standards we intend to use.  Open to (sane) discussion. :)
 * [[Useful links]] - Possibly helpful external links.
+
+## How-Tos
+A series of short descriptions of how to extend the game. They cannot replace the rest of the documentation, but might get you going a bit faster…
+These guides are probably not exhaustive and should probably be extended
+* [[Create a map using Tiled Map Editor]] - some infos about maps and Tiled Map Editor
+* [[How to add an item|Add an item]] - add an item to the game
 
 ## Overview
 * [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client.
