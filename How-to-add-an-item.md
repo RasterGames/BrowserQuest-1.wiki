@@ -28,7 +28,8 @@ To add the item to the map it should be added under the form of a 16x16 tile to 
 e.g.: type → rosettastone in our example. You then can add it like any other item.
 
 ### [client/js/renderer.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/renderer.js)
-In this file you can add extra rendering info. For instance, on [line 381](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/renderer.js#L381), all entities but the cake are added sparks : `if(entity instanceof Item && entity.kind !== Types.Entities.CAKE) {[…]}`.
+In this file you can add extra rendering info. For instance, on [line 381](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/renderer.js#L381), all entities but the cake are added sparks : `if(entity instanceof Item && entity.kind !== Types.Entities.CAKE) {[…]}`
+See below for explanation of `Types.Entities.CAKE.`
 
 ##Add it to the game
 There are several steps in order to include the item in the game.
@@ -38,10 +39,29 @@ This is the file that processes the list of entities of the map and decides asso
 
 In the items section of the file, add your entity. E.g.:
 `    EntityFactory.builders[Types.Entities.ROSETTASTONE] = function(id){
-
 		return new Items.RosettaStone(id);
-
 	}`
 The new kind thus created is «Types.Entities.ROSETTASTONE».
 
-### [client/js/entityfactory.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/entityfactory.js)
+### Define the kind of item
+[/shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js) holds the taxonomy of entities in the game.
+
+The variable `kinds` holds the different types of objects (`"player"`, `"mob"`, `"weapon"`, `"armor"`, `"object"`, `"npc"`), add your item to the kinds.
+e.g.: `rosettastone: [Types.Entities.ROSETTASTONE, "object"],`
+
+You can further describe your object by adding it to the disposable list of expandable items for instance:
+`Types.isExpendableItem = function(kind) {
+    return Types.isHealingItem(kind)
+        || kind === Types.Entities.FIREPOTION
+        || kind === Types.Entities.CAKE
+        || kind === Types.Entities.ROSETTASTONE;
+};`
+
+### Define the item's behavior
+This is done in [client/js/item.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/item.js).
+
+There are different kinds of items:
+* `"weapon"` → changes the user's weapon upon loot;
+* `"armor"` → changes the user's armor upon loot;
+* `"object"` → a healing object (in most cases).
+
