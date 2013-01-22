@@ -15,10 +15,19 @@ e.g.: For our epigraphist, we will create a scrutinize action : `"scrutinize": {
 Finally, do not forget to add your json file to the list of sprites in [client/js/sprites.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/sprites.js):
 e.g.: add line `'text!../sprites/epigraphist.json',`
 
+### Display it as a status
+[client/js/app.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/app.js) defines a getIconPath method, which returns a path to an image will be added to the interface as armor status.
+This method adds 'item-' to the sprite name (which is the name of the armor).
+
+This item- can both be used to be an item that the player loots to get the armor and as a status element. Refer to [[How to add an item]] to make it a full scale item. This png sprite can be used just to indicate the status. Due to css constraints, the smaller scale of this version must be 96x16 px.
+
+In [client/js/app.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/app.js), it is [possible](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/app.js#L247) to decide that an armor is just temporary and should not be added to the status… 
+
 ## Create the related entity
 The link between the entity and the sprite is to be defined in [shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js).
 Assign a constant to the entity (in variable `Types.Entities` — attribute `Entities` of the variable `Types` —: `EPIGRAPHIST: 57`) and then _make the link_, by creating a kind (in variable `kinds`, add `epigraphist: [Types.Entities.EPIGRAPHIST, "armor"]`).
 
 **NB:** When building a real armor, it should maybe be added to the array `Types.rankedArmor`, in order to estimate its capabilities.
 
-##
+## Integrate in the game
+
