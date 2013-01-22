@@ -50,4 +50,5 @@ In the [Game.connect()](https://github.com/browserquest/BrowserQuest/blob/79431c
 This will assign the method call to the epigraphist_callback variable previously defined.
 * Wherever you need to (where you will launch the event that will change the armor), call the variable containing the method: `onLoot: function(player){
 				player.epigraphist_callback();
-			}` ← for the case in which an onLoot method is added to an item.
+			}` ← for the case in which an onLoot method is added to an item (for instance, the rosetta stone we defined [[here|
+How to add an item]]).
