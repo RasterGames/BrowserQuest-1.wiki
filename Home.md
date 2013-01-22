@@ -24,6 +24,7 @@ A series of short descriptions of how to extend the game. They cannot replace th
 These guides are probably not exhaustive and should probably be extended
 * [[Create a map using Tiled Map Editor]] - some infos about maps and Tiled Map Editor;
 * [[Add an item|How to add an item]] - add an item to the game;
+* [[Add a persona|How to add a persona]] - add a persona to the game (under the form of an armor);
 * [[Add an achievement|How to add an achievement]] - add an [[achievement|Achievements]] to the game.
 
 ## Overview
