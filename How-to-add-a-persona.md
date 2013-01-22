@@ -12,3 +12,13 @@ To create a new action, it can reuse an animation line in the spritesheet or cre
 
 e.g.: For our epigraphist, we will create a scrutinize action : `"scrutinize": {"length": 4,"row": 9}`
 
+Finally, do not forget to add your json file to the list of sprites in [client/js/sprites.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/sprites.js):
+e.g.: add line `'text!../sprites/epigraphist.json',`
+
+## Create the related entity
+The link between the entity and the sprite is to be defined in [shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js).
+Assign a constant to the entity (in variable `Types.Entities` — attribute `Entities` of the variable `Types` —: `EPIGRAPHIST: 57`) and then _make the link_, by creating a kind (in variable `kinds`, add `epigraphist: [Types.Entities.EPIGRAPHIST, "armor"]`).
+
+**NB:** When building a real armor, it should maybe be added to the array `Types.rankedArmor`, in order to estimate its capabilities.
+
+##
