@@ -1,0 +1,1 @@
+Like for [[adding an item|How to add an item]] start by drawing your sprite.
