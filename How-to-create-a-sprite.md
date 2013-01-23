@@ -9,7 +9,7 @@ To keep inline with the visual style of the game, instead of drawing big sprites
 
 ## Create the image for your sprite
 This should be a png file with transparent background containing all the "states" for your object's animations in a line (item, player or npc). Each animation (action) is a line. The name of the png file should be explicit — for items **it must start with _item_** (see [client/js/item.js](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/item.js#L26)).
-e.g.: item-rosettastone.png, epigraphist.png, etc.
+e.g.: item-rosettastone.png, epigraphist.png, librarian.png, etc.
 
 ## Define the rendering of the sprite
 This should be done by creating a .json file with the same name as the sprite in the folder [client/sprites](https://github.com/browserquest/BrowserQuest/tree/master/client/sprites). In our example, our sprite was called « item-rosettastone.png » we will thus call it « item-rosettastone.json ».
@@ -19,10 +19,10 @@ The content of the file is pretty straightforward, except the offset. The image 
 
 ## Add it to the list of sprites
 To do so, a link to the .json file you just created must be added to [client/js/sprites.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/sprites.js).
-e.g.: add line `'text!../sprites/item-rosettastone.json',`
+e.g.: add line `'text!../sprites/item-rosettastone.json',` or `'text!../sprites/librarian.json',` (the first is an item, the second an NPC)
 
 ## Add it to the map
-To add the item to the map it should be added under the form of a 16x16 tile to the [mobset.png](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/tmx/mobset.png) used to edit the map and a [[type property|Create a map using Tiled Map Editor]] should be added to this tile, containing the name of the sprite (without “item” for items).
+To add the item or non playing character to the map it should be added under the form of a 16x16 tile to the [mobset.png](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/tmx/mobset.png) used to edit the map and a [[type property|Create a map using Tiled Map Editor]] should be added to this tile, containing the name of the sprite (without “item” for items).
 
 e.g.: type → rosettastone in our example. You then can add it like any other item.
 
