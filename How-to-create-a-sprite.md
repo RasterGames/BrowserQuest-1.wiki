@@ -29,3 +29,20 @@ e.g.: type → rosettastone in our example. You then can add it like any other i
 ### [client/js/renderer.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/renderer.js)
 In this file you can add extra rendering info. For instance, on [line 381](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/renderer.js#L381), all entities but the cake are added sparks : `if(entity instanceof Item && entity.kind !== Types.Entities.CAKE) {[…]}`
 See below for explanation of `Types.Entities.CAKE.`
+
+##Non-item sprite
+This section uses the example of the [[How to add a persona]] article.
+The logic behind the creation of the sprite is exactly the same as for an [[item|How to add an item]], except for a few details:
+* of course the name of the file should not start with “item”.
+* the player can perform various actions, each action will be associated to an animation, the png file should contain one line of sprites per action;
+* as a consequence the .json file should define every action.
+
+Therefore, in our example, we will create a series of ”epigraphist.png” spritesheets (in [client/img/1](https://github.com/browserquest/BrowserQuest/tree/master/client/img/1), [2](https://github.com/browserquest/BrowserQuest/tree/master/client/img/2) and [3](https://github.com/browserquest/BrowserQuest/tree/master/client/img/3)), growing in size and associate an [client/sprites/](https://github.com/browserquest/BrowserQuest/tree/master/client/sprites)epigraphist.json with all its actions.
+
+To create a new action, it can reuse an animation line in the spritesheet or create a new one, but needs to be described in the .json file.
+
+e.g.: For our epigraphist, we will create a scrutinize action : `"scrutinize": {"length": 4,"row": 9}`
+
+Finally, do not forget to add your json file to the list of sprites in [client/js/sprites.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/sprites.js):
+e.g.: add line `'text!../sprites/epigraphist.json',`
+
