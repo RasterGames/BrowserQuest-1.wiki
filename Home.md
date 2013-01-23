@@ -43,6 +43,7 @@ These guides are probably not exhaustive and should probably be extended
 * [[BubbleManager]] - Property and method list done, with good method descriptions.
 * [[Game]] - Stub only, needs work.
 * [[Storage]] - Initial property and method list done, some methods have descriptions.
+* [[NpcTalk]] ([npc.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npc.js)) - Handles both what NPC say and how they say it.
 
 ### Server
 * [[Server]] - Initial property and method list done, needs more in-depth method info added.
@@ -79,7 +80,6 @@ Note - Communication between the client and server happens via gameclient.js (cl
 * [client/js/mapworker.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/mapworker.js)
 * [client/js/mob.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/mob.js)
 * [client/js/mobs.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/mobs.js)
-* [client/js/npc.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npc.js)
 * [client/js/npcs.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npcs.js)
 * [client/js/pathfinder.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/pathfinder.js)
 * [client/js/player.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/player.js)
