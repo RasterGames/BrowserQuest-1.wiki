@@ -1,6 +1,7 @@
 Here we are going to see which files to edit to add a new persona. To exemplify, we will follow up on the “[[How to add an item]]” article in which we created a “rosetta stone” item, to create an [epigraphist](http://en.wikipedia.org/wiki/Epigraphist) (nothing to do with the actual game…)
 
 ## Create your sprite
+See the [[How to create a sprite]] article.
 
 ### Display it as a status
 [client/js/app.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/app.js) defines a getIconPath method, which returns a path to an image will be added to the interface as armor status.
