@@ -9,7 +9,7 @@ The Npc class extends class [Character](https://github.com/browserquest/BrowserQ
 *`init`: initialises the npc;
 *`talk`: displays the next sentence associated to the character in the NpcTalk table.
 
-### Potential improvements
+## Potential improvements
 * The class can be modified with a condition for each sequence so that the message of the character changes depending on who asks when (depending on achievements, the worn armor, etc.)
 
 * It could also be modified to provide multilingual support.
