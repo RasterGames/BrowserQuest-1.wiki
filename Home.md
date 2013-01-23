@@ -43,7 +43,7 @@ These guides are probably not exhaustive and should probably be extended
 * [[BubbleManager]] - Property and method list done, with good method descriptions.
 * [[Game]] - Stub only, needs work.
 * [[Storage]] - Initial property and method list done, some methods have descriptions.
-* [[NpcTalk]] ([npc.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npc.js)) - Handles both what NPC say and how they say it.
+* [[Npc]] ([npc.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npc.js)) - Handles both what NPC say and how they say it.
 
 ### Server
 * [[Server]] - Initial property and method list done, needs more in-depth method info added.
