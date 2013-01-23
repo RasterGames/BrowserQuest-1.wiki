@@ -34,7 +34,7 @@ See below for explanation of `Types.Entities.CAKE.`
 This section uses the example of the [[How to add a persona]] article.
 The logic behind the creation of the sprite is exactly the same as for an [[item|How to add an item]], except for a few details:
 * of course the name of the file should not start with “item”.
-* the player can perform various actions, each action will be associated to an animation, the png file should contain one line of sprites per action;
+* the player/NPC can perform various actions, each action will be associated to an animation, the png file should contain one line of sprites per action;
 * as a consequence the .json file should define every action.
 
 Therefore, in our example, we will create a series of ”epigraphist.png” spritesheets (in [client/img/1](https://github.com/browserquest/BrowserQuest/tree/master/client/img/1), [2](https://github.com/browserquest/BrowserQuest/tree/master/client/img/2) and [3](https://github.com/browserquest/BrowserQuest/tree/master/client/img/3)), growing in size and associate an [client/sprites/](https://github.com/browserquest/BrowserQuest/tree/master/client/sprites)epigraphist.json with all its actions.
