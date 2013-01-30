@@ -65,10 +65,13 @@ This type of zone is pretty self-explanatory. Each door teleports the user to an
 *  o: orientation → 'u' up, 'd' down, 'l' left, 'r' right
 *  x: exit position → (coordinates)
 *  y: exitposition → (coordinates)
-In the following illustration, a 30x15 screen is displayed. By convention, the camera always is separated by 7x7 tiles from the bottom left corner. In the following screen, the door is situated at mid screen and the room is centered. The door is on tile (126,143), hence the origin (bottom left corner) at (112,145) and the camera will be at (112+7,145-7) = (119,138). From the bottom-left corner we move right (x+7) and up (y-7). To sum up, a door pointing to this room will have the following attributes:
+
+In the following illustration, a 30x15 screen is displayed. By convention, the camera always is separated by 7x7 tiles from the bottom left corner of the screen.
+
+In the following screen, the door is situated at mid screen and the room is centered. The door is on tile (126,143), hence the origin (bottom left corner) at (112,145) and the camera will be at (112+7,145-7) = (119,138). From the bottom-left corner we move right (x+7) and up (y-7). To sum up, a door pointing to this room will have the following attributes:
 * cx: 119
 * cy: 138
-* o: u ← the character looks up when going through the door
+* o: u ← the character looks up when going in through the door
 * x: 126
 * y: 143
 ![room-doc](https://f.cloud.github.com/assets/3218235/111464/9d121456-6af6-11e2-8c35-41ed675836a5.png)
