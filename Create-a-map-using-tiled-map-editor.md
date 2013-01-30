@@ -49,7 +49,7 @@ Each tile of each tilesheet in Tile Map Editor can be assigned a set of attribut
 * 'c' → closed(?): for walls and other sprites which block the player;
 * 'v' → visible(?): the user can share the tile with the object, but the object will remain visible over the player (typically used to allow the player to walk behind the top of the trees or houses).
 
-## Roaming
+## ![area](http://img202.imageshack.us/img202/7351/areasg.png) Roaming
 This is used to create zones of "roaming" enemies. They will be placed randomly in the area, and behave according to their class.
 
 The **type** of the area will bear the name of the class of "mob" to place in the zone.
@@ -76,3 +76,9 @@ In the following screen, the door is situated at mid screen and the room is cent
 * y: 143
 ![room-doc](https://f.cloud.github.com/assets/3218235/111464/9d121456-6af6-11e2-8c35-41ed675836a5.png)
 
+## ![area](http://img202.imageshack.us/img202/7351/areasg.png) chestareas
+todo
+## ![area](http://img202.imageshack.us/img202/7351/areasg.png) chests
+todo
+## ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
+todo
