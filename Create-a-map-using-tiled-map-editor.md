@@ -55,14 +55,21 @@ This is used to create zones of "roaming" enemies. They will be placed randomly 
 The **type** of the area will bear the name of the class of "mob" to place in the zone.
 
 The **nb** property says how many enemies should be added. (NB: there might be limits regarding the density of population in the area, haven't checked that yet…)
+## ![area](http://img202.imageshack.us/img202/7351/areasg.png) Zones
+Each screen is a 30 tiles x 15 tiles portion of the map. The zones layer contains a sum of such rectangle. It does not appear to be used when the map is processed, but just to show the screens to the user and where they overlap. In the game screen change when the user reaches the edge.
 
-## Doors
-(To verify…)
+## ![area](http://img202.imageshack.us/img202/7351/areasg.png) Doors 
 This type of zone is pretty self-explanatory. Each door teleports the user to another spot in the map, thanks to its properties :
 * cx: camera position → (coordinates)
 * cy: camera position → (coordinates)
 *  o: orientation → 'u' up, 'd' down, 'l' left, 'r' right
 *  x: exit position → (coordinates)
 *  y: exitposition → (coordinates)
-
+In the following illustration, a 30x15 screen is displayed. By convention, the camera always is separated by 7x7 tiles from the bottom left corner. In the following screen, the door is situated at mid screen and the room is centered. The door is on tile (126,143), hence the origin (bottom left corner) at (112,145) and the camera will be at (112+7,145-7) = (119,138). From the bottom-left corner we move right (x+7) and up (y-7). To sum up, a door pointing to this room will have the following attributes:
+* cx: 119
+* cy: 138
+* o: u ← the character looks up when going through the door
+* x: 126
+* y: 143
+![room-doc](https://f.cloud.github.com/assets/3218235/111464/9d121456-6af6-11e2-8c35-41ed675836a5.png)
 
