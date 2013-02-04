@@ -3,9 +3,9 @@
 ### Initialization/World Setup
 
 [server/maps/world_server.json](https://github.com/browserquest/BrowserQuest/blob/master/server/maps/world_server.json) contains list of:
-* width, height - of the tile viewing area???
-* collisions - tile names? i think these are where you cannot walk. (why are these not coordinates?)
-* doors - list of hashes of the form {"x":80,"y":211,"p":0,"tcx":148,"tcy":306,"to":"u","tx":155,"ty":311}
+* width, height - of the map (in tiles, not pixels) Every tile is then identified with a number. The width and height is **probably** used to infer the (x,y) coordinates of every tile based on their id.
+* collisions - IDs of the tiles where you cannot walk.
+* doors - list of hashes of the form {"x":80,"y":211,"p":0,"tcx":148,"tcy":306,"to":"u","tx":155,"ty":311} (cf. [[Create a map using tiled map editor]])
 * checkpoints: {"id":1,"x":14,"y":210,"w":9,"h":2,"s":1}
 * roaming areas: {"id":0,"x":10,"y":206,"width":13,"height":7,"type":"rat","nb":3} - defined an area with a specific type and number of mob characters present?
 * chestAreas: {"x":2,"y":77,"w":6,"h":5,"i":[24,66],"tx":6,"ty":75}
