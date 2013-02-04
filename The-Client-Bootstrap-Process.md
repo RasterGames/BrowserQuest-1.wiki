@@ -62,8 +62,8 @@
   * `onDisconnect()` -- This gets called to display a parchment if you lose your WebSocket connection?  I was able to call it by killing the node.js server while in-game.
   * `onPlayerDeath()` -- Removes the credits screen (credits link is always potentially visible, even while game is running.  Link for it exists outside of game viewport), shows Death screen
   * `onPlayerEquipmentChange()` -- Runs app.initEquipmentIcons() to display appropriate new equipment icons
-  * `onPlayerInvincible()` -- Gets called when player picks up a Firefox potion.  Updates the health bar (#hitpoints) to be orange/invincible-mode
-  * `onNbPlayersChange()` -- TODO: What does "Nb" stand for?  Updates the player count divs (the one displayed in the bar, and the popup).  Note: the worldPlayers variable refers to players in your instance
+  * `onPlayerInvincible()` -- Gets called when player picks up a Firefox potion. Updates the health bar (#hitpoints) to be orange/invincible-mode
+  * `onNbPlayersChange()` -- Gets called when the number (Nb) of connected players changes. Updates the player count divs (the one displayed in the bar, and the popup).  Note: the worldPlayers variable refers to players in your instance
   * `onAchievementUnlock()` -- Calls app.unlockAchievement().  Shows appropriate Achievement popdown, unlocks achievement in Achievements screen
   * `onNotification()` -- Calls app.showMessage(), displays message in notification bar along bottom of UI.
 
