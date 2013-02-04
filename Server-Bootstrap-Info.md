@@ -29,5 +29,6 @@ Initial static entity positions - eg. you want to place an NPC in one of the sta
 
 ##Dependency graph
 The following graph was created using [madge](https://npmjs.org/package/madge):
-![server](https://f.cloud.github.com/assets/3218235/123581/028fe5f6-6ecb-11e2-8cd3-3cfe85d13bc7.png)
-NB: maybe the liibility of the graph could be improved by toying with madge parameters.
+[![server](https://f.cloud.github.com/assets/3218235/123581/028fe5f6-6ecb-11e2-8cd3-3cfe85d13bc7.png)](https://f.cloud.github.com/assets/3218235/123581/028fe5f6-6ecb-11e2-8cd3-3cfe85d13bc7.png)
+
+NB: maybe the lisibility of the graph could be improved by toying with madge parameters.
