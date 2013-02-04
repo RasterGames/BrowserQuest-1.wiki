@@ -4,7 +4,7 @@
 
 * Upon load of `index.html` in a browser, the app is kicked off by the load of `require-jquery.js` at the bottom of the document.  This script reads the data-main attribute of its `<script>` tag and loads `home.js`.
 * `home.js` loads `Class`, `Underscore`, `Stacktrace`, and `Util` modules.  It then requires `main.js`.
-* `main.js` loads `JQuery`, and `App`.  It defines the `initApp()` function and runs it.
+* `main.js` loads `JQuery` `App` and `entrypoint`.  It defines the `initApp()` function and runs it.
 
 ## initApp() -- main.js
 
@@ -58,7 +58,7 @@
 
 * The rest of initGame() mostly deals with setting up callbacks on various in-game events.  These callbacks mostly deal with the HTML/non-canvas elements in the app:
 
-  * `onGameStart()` -- Sets the equipment icons to the appropriate icons for whatever equipment the player has
+  * `onGameStart()` -- Sets the equipment icons to the appropriate icons for whatever equipment the player has and uses [entrypoint](https://github.com/browserquest/BrowserQuest/blob/master/client/js/entrypoint.js) to apply some log-in procedure depending on url variables.
   * `onDisconnect()` -- This gets called to display a parchment if you lose your WebSocket connection?  I was able to call it by killing the node.js server while in-game.
   * `onPlayerDeath()` -- Removes the credits screen (credits link is always potentially visible, even while game is running.  Link for it exists outside of game viewport), shows Death screen
   * `onPlayerEquipmentChange()` -- Runs app.initEquipmentIcons() to display appropriate new equipment icons
