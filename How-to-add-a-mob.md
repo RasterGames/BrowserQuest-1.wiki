@@ -26,10 +26,10 @@ Add your mob in client/js/mobs.js
 >             }
 >         }),
 
-moveSpeed: The effectivement movement speed of the mob
-idleSpeed: Animation speed while idke
-walkSpeed: Animation speed while walking
-isAggressive: Attack a player if he's too close (just on the tile next to the mob)
+* moveSpeed: The effectivement movement speed of the mob
+* idleSpeed: Animation speed while idke
+* walkSpeed: Animation speed while walking
+* isAggressive: Attack a player if he's too close (just on the tile next to the mob)
 
 note on isAffressive:
 It's does'nt work while the mob is moving, only when idle.
@@ -37,5 +37,5 @@ It's does'nt work while the mob is moving, only when idle.
 ### Add it to the map
 
 Create a new mob area, set:
--the type to your mob name
--the property "nb" to the number of mob in your area
+* type to your mob name
+* a new property "nb" to the number of mob in your area
