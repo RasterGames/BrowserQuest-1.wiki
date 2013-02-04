@@ -30,7 +30,7 @@ A map should have the following layers (see [processmap.js](https://github.com/b
 
 The following layers seem to be used for the developer's convenience, but are not exported to the game :
 * ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) zones ← used to see screens in the map editor
-* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) mobile zones ← ???
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) mobile zones ← used to see mobiles screen in the map editor (when the player pass a door, the framing can be different)
 * ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) portals ← used to see portal doors in the map editor
 
 ## Tilesheets
@@ -48,6 +48,7 @@ Each tile of each tilesheet in Tile Map Editor can be assigned a set of attribut
 * none : user can tread on the tile;
 * 'c' → closed(?): for walls and other sprites which block the player;
 * 'v' → visible(?): the user can share the tile with the object, but the object will remain visible over the player (typically used to allow the player to walk behind the top of the trees or houses).
+* 'length' → animated : animate using the X sprites on the right of the tilesheet (the beach waves for example)
 
 ## ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) Roaming
 This is used to create zones of "roaming" enemies. They will be placed randomly in the area, and behave according to their class.
