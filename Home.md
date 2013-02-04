@@ -25,6 +25,7 @@ These guides are probably not exhaustive and should probably be extended
 * [[Create a map using Tiled Map Editor]] - some infos about maps and Tiled Map Editor;
 * [[Create a sprite|How to create a sprite]] - the part that is common to all sprites;
 * [[Add an item|How to add an item]] - add an item to the game;
+* [[Add a new mob|How to add a mob]] - add a new mob to the game;
 * [[Add a Non Playing Character|How to add a Non Playing Character]] - add a (non roaming) NPC;
 * [[Add a persona|How to add a persona]] - add a persona to the game (under the form of an armor);
 * [[Add an achievement|How to add an achievement]] - add an [[achievement|Achievements]] to the game.
