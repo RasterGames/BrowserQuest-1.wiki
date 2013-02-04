@@ -9,29 +9,29 @@ The gzipped versions can be 300 times smaller than their XML counterpart, yet to
 
 ## Layer types
 In tiled map editor, there are mainly two types of object layers that can be superimposed: areas and tiles.
-* ![Areas](http://img202.imageshack.us/img202/7351/areasg.png) ← Areas/Objects
+* ![Areas](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) ← Areas/Objects
 Areas can store various information (right-click on a given area to get its properties). The default properties are name, type, position (x,y) and size (height, width). The user then can create _ad hoc_ properties, giving them name and value.
-* ![Tiles](http://img716.imageshack.us/img716/6849/tilesd.png) ← Tiles
+* ![Tiles](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) ← Tiles
 The meaning of each layer (and each object in each layer) is dictated by some info added in the file.
 
 ## Layer names
 A map should have the following layers (see [processmap.js](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/processmap.js)):
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) checkpoints
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) music
-* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) blocking
-* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) plateau
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) roaming
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) doors
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) chestareas
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) chests
-* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
-* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) Terrain (a variety of sprites and landscape tiles), only the ticked (✔) layers will be included in the final map
-* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) don't remove this layer 
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) checkpoints
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) music
+* ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) blocking
+* ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) plateau
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) roaming
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) doors
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) chestareas
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) chests
+* ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) entities
+* ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) Terrain (a variety of sprites and landscape tiles), only the ticked (✔) layers will be included in the final map
+* ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) don't remove this layer 
 
 The following layers seem to be used for the developer's convenience, but are not exported to the game :
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) zones ← used to see screens in the map editor
-* ![area](http://img202.imageshack.us/img202/7351/areasg.png) mobile zones ← ???
-* ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) portals ← used to see portal doors in the map editor
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) zones ← used to see screens in the map editor
+* ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) mobile zones ← ???
+* ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) portals ← used to see portal doors in the map editor
 
 ## Tilesheets
 The map editor uses tilesheets to associate with every tile you select a certain pixel set. The tilesheets are linked to the map by means of a relative path. The original maps will use :
@@ -49,16 +49,16 @@ Each tile of each tilesheet in Tile Map Editor can be assigned a set of attribut
 * 'c' → closed(?): for walls and other sprites which block the player;
 * 'v' → visible(?): the user can share the tile with the object, but the object will remain visible over the player (typically used to allow the player to walk behind the top of the trees or houses).
 
-## ![area](http://img202.imageshack.us/img202/7351/areasg.png) Roaming
+## ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) Roaming
 This is used to create zones of "roaming" enemies. They will be placed randomly in the area, and behave according to their class.
 
 The **type** of the area will bear the name of the class of "mob" to place in the zone.
 
 The **nb** property says how many enemies should be added. (NB: there might be limits regarding the density of population in the area, haven't checked that yet…)
-## ![area](http://img202.imageshack.us/img202/7351/areasg.png) Zones
+## ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) Zones
 Each screen is a 30 tiles x 15 tiles portion of the map. The zones layer contains a sum of such rectangle. It does not appear to be used when the map is processed, but just to show the screens to the user and where they overlap. In the game screen change when the user reaches the edge.
 
-## ![area](http://img202.imageshack.us/img202/7351/areasg.png) Doors 
+## ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) Doors 
 This type of zone is pretty self-explanatory. Each door teleports the user to another spot in the map, thanks to its properties :
 * cx: camera position → (coordinates)
 * cy: camera position → (coordinates)
@@ -76,9 +76,9 @@ In the following screen, the door is situated at mid screen and the room is cent
 * y: 143
 ![room-doc](https://f.cloud.github.com/assets/3218235/111464/9d121456-6af6-11e2-8c35-41ed675836a5.png)
 
-## ![area](http://img202.imageshack.us/img202/7351/areasg.png) chestareas
+## ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) chestareas
 todo
-## ![area](http://img202.imageshack.us/img202/7351/areasg.png) chests
+## ![area](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) chests
 todo
-## ![tile](http://img716.imageshack.us/img716/6849/tilesd.png) entities
+## ![tile](https://f.cloud.github.com/assets/3218235/123149/f1c295d0-6eb0-11e2-8bb8-f9812ab43207.png) entities
 todo
