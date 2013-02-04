@@ -26,3 +26,8 @@ Starting areas are those checkpoints (in the world_server.json) that have s == 1
 
 Initial static entity positions - eg. you want to place an NPC in one of the starting areas:
 - tile id vs. x,y position? in [server/js/worldserver.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/worldserver.js), spawnStaticEntities() calls map.tileIndexToGridPosition()
+
+##Dependency graph
+The following graph was created using [madge](https://npmjs.org/package/madge):
+![server](https://f.cloud.github.com/assets/3218235/123581/028fe5f6-6ecb-11e2-8cd3-3cfe85d13bc7.png)
+NB: maybe the liibility of the graph could be improved by toying with madge parameters.
