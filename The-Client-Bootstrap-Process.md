@@ -99,4 +99,4 @@
 
 ##Dependency graph
 The following graph was generated using [madge](https://npmjs.org/package/madge)
-![client](https://f.cloud.github.com/assets/3218235/123582/0292f9d0-6ecb-11e2-8420-40730abb382b.png)
+[![client](https://f.cloud.github.com/assets/3218235/123582/0292f9d0-6ecb-11e2-8420-40730abb382b.png)](https://f.cloud.github.com/assets/3218235/123582/0292f9d0-6ecb-11e2-8420-40730abb382b.png)
