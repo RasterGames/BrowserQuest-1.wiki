@@ -7,6 +7,11 @@ The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/
 * csv files (not handled).
 The gzipped versions can be 300 times smaller than their XML counterpart, yet to this day the only format handled is the all XML. Make sure the "saving" settings are right in order to be able to export the maps.
 
+### Ids
+Once inside browserquest each tile can be identified either:
+* by its (x,y) coordinates ;
+* by a unique Id [((x+1) + map_width*y)](https://github.com/browserquest/BrowserQuest/blob/master/client/js/map.js#L174)
+
 ## Layer types
 In tiled map editor, there are mainly two types of object layers that can be superimposed: areas and tiles.
 * ![Areas](https://f.cloud.github.com/assets/3218235/123150/f1e6bf6e-6eb0-11e2-8100-5cd97ceb59d7.png) ← Areas/Objects
