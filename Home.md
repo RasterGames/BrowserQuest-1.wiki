@@ -35,7 +35,8 @@ These guides are probably not exhaustive and should probably be extended
 * [[Server Bootstrap Info]] - Mostly a stub, with info copied from the ParticleQuest Etherpad.
 * [[Achievements]] - Has achievement related property list, the list of achievements, and info on how the methods are used.
 * [[Battle System]] - Mostly a stub, needs work.
-* [Layout and Image Editing for the BrowserQuest Client](https://github.com/browserquest/BrowserQuest/wiki/Layout-and-Image-Editing-for-the-BrowserQuest-Client) - Want to change the way the BrowserQuest client looks? 
+* [Layout and Image Editing for the BrowserQuest Client](https://github.com/browserquest/BrowserQuest/wiki/Layout-and-Image-Editing-for-the-BrowserQuest-Client) - Want to change the way the BrowserQuest client looks?
+* [[IDs]] - All the entities present in the "world" are identified, how do these work ?
 
 ## Classes
 ### Client
