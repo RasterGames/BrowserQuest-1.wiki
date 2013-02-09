@@ -35,7 +35,8 @@ note on isAffressive:
 It's does'nt work while the mob is moving, only when idle.
 
 ### Add it to the map
-
-Create a new mob area, set:
-* type to your mob name
-* a new property "nb" to the number of mob in your area
+There are two ways to add mobs to the map :
+* Create a new mob area, set:
+    * type to your mob name;
+    * a new property "nb" to the number of mob in your area;
+* Create a new mob in the mobset.png file and use that to add mobs, one mob at a time on a precise tile (cf. [[How to create a sprite]])
