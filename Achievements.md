@@ -31,3 +31,16 @@ Achievement names
 * RICKROLLD
 
 Achievements are unlocked via the `tryUnlockingAchievement(name)` method in `Game`.  If `this.achievements[name].isCompleted()` returns `true`, and the achievement has not already been unlocked, `this.unlock_callback(id, name, desc)` is called and the achievement sound is played.
+
+Edit achievements
+-----------------
+
+Achievements are currently hardcoded in the js [client/js/game.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/game.js).
+
+Area achievements are defined at line ~874 in game.js.
+
+>                     if((self.player.gridX <= 85 && self.player.gridY <= 179 && self.player.gridY > 178) || (self.player.gridX <= 85 && self.player.gridY <= 266 && self.player.gridY > 265)) {
+                        self.tryUnlockingAchievement("INTO_THE_WILD");
+                    }
+
+
