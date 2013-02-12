@@ -10,6 +10,10 @@ The constants associated to the message types are centralized in [shared/js/game
 Once a new message type has been added to the constants, it needs to be specified further.
 
 ## Message formats
-The formats of the messages are stored in [server/js/format.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js).
+### Server side
+The formats of the messages that the server might receive are stored in [server/js/format.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js).
 
 Messages exchanged take the form of an array of data each cell of which can be either a number `'n'` or a string `'s'`. These descriptions are stored in an array (`FormatChecker.formats[Types.Messages.*]`) when they are fixed. When a message can have various number of parameters, the testing is to be hard coded in [check()](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js#L23) (cf. the case of `Types.Messages.WHO`).
+
+### Client side
+The format are consistent with the `send*` functions provided in [client/js/gameclient.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L467). These send function provide an array with the type of message in the first cell and parameters in the next ones.
