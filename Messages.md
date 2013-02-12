@@ -9,13 +9,27 @@ The constants associated to the message types are centralized in [shared/js/game
 
 Once a new message type has been added to the constants, it needs to be specified further.
 
-## Message formats
-### Messages from the client to the server
-#### Server side
-
+## Messages from the client to the server
+### Server side
 The formats of the messages that the server might **receive** are stored in [server/js/format.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js).
 
 Messages exchanged take the form of an array of data each cell of which can be either a number `'n'` or a string `'s'`. These descriptions are stored in an array (`FormatChecker.formats[Types.Messages.*]`) when they are fixed. When a message can have various number of parameters, the testing is to be hard coded in [check()](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js#L23) (cf. the case of `Types.Messages.WHO`).
 
-#### Client side
+### Client side
 The formats are consistent with the **`send*`** functions provided in [client/js/gameclient.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L467). These send function provide an array with the type of message in the first cell and parameters in the next ones.
+
+## Messages from the server to the client
+### Server side
+The messages sent by the server are stored in 
+[server/js/message.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/message.js#L92). They come with an `init` and with a `serialize` method.
+
+The `init` method associates the relevant information to the message (e.g. EquipItem is initialized with a player and an itemKind and stores the id of the player and the itemKind).
+
+The `serialize` method creates an array starting with the constant associated with the type of message and is followed by the relevant data.
+
+### Client side
+The `[GameClient.handlers](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L14)` array associates to each message ID (cf. [shared/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js#L3) and above) a receive function.
+
+e.g.:`GameClient.handlers[Types.Messages.EQUIP] = this.receiveEquipItem;`
+
+This function is defined later in [client/js/gameclient.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L164), which will call a callback function (e.g.: [`GameClient.equip_callback`](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L288) which is to be associated with a function to instantiate the callback : [`onPlayerEquipItem`](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L419).
