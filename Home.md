@@ -37,6 +37,7 @@ These guides are probably not exhaustive and should probably be extended
 * [[Battle System]] - Mostly a stub, needs work.
 * [Layout and Image Editing for the BrowserQuest Client](https://github.com/browserquest/BrowserQuest/wiki/Layout-and-Image-Editing-for-the-BrowserQuest-Client) - Want to change the way the BrowserQuest client looks?
 * [[IDs]] - All the entities present in the "world" are identified, how do these work ?
+* [[Messages]] - How the client and the server exchange
 
 ## Classes
 ### Client
