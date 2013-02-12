@@ -1,0 +1,13 @@
+The addition of new functionnalities to browser quest will most likely require that the server and the client exchange information. Beyond the websockets in themselves, we'll try to explain here how the server and the client exchange.
+
+They do so by sending each other messages. Each messages is associated to a constant which allows the recipient to expect a certain data structuration, which in terms allows the listener to interpret the data sent to it.
+
+## List of message types
+The constants associated to the message types are centralized in [shared/js/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js#L3).
+
+Once a new message type has been added to the constants, it needs to be specified further.
+
+## Message formats
+The formats of the messages are stored in [server/js/format.js](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js).
+
+Messages exchanged take the form of an array of data each cell of which can be either a number `'n'` or a string `'s'`. These descriptions are stored in an array (`FormatChecker.formats[Types.Messages.*]`) when they are fixed. When a message can have various number of parameters, the testing is to be hard coded in [check()](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js#L23) (cf. the case of `Types.Messages.WHO`).
