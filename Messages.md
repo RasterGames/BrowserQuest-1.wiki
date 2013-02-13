@@ -47,5 +47,9 @@ The `Player` class which is linked to a `connection` (cf. [[IDs]]) defines a `se
 The listeners defined above should then process these messages.
 
 ### From the client to the server
-The methods created in the gameclient in the first part of this explanation are called from the instance of gameclient stored in the game object through actions of the player.
+Like for sending messages, the two implementations of connection implement the way they receive messages. Both call the same callback function (`listenCallback`), which is defined at the level of the connection generic class. A "connection" listener is then associated to every server side player.
+
+These listeners process the message sent by the methods created in the GameClient in the first part of this explanation. It is the instance of `GameClient` stored in the `Game` that sends the messages triggered by the actions of the player.
+
+
 
