@@ -16,6 +16,8 @@ The formats of the messages that the server might **receive** are stored in [ser
 
 Messages exchanged take the form of an array of data each cell of which can be either a number `'n'` or a string `'s'`. These descriptions are stored in an array (`FormatChecker.formats[Types.Messages.*]`) when they are fixed. When a message can have various number of parameters, the testing is to be hard coded in [check()](https://github.com/browserquest/BrowserQuest/blob/master/server/js/format.js#L23) (cf. the case of `Types.Messages.WHO`).
 
+Then the objects that contain a connection can receive the messages (see `Player::init()`).
+
 #### Client side
 The formats are consistent with the **`send*`** functions provided in [client/js/gameclient.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L467). These "send" functions provide an array with the type of message in the first cell and parameters in the next ones. Then, they send it through the `sendMessage` function in [client/js/gameclient.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L110)
 
