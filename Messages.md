@@ -44,7 +44,7 @@ There are then two implementations of the `Server` class, which go along with tw
 
 Each of the implementations define a `send` and a `sendUTF8` method.
 
-The `Player` class which is linked to a `connection` (cf. [[IDs]]) defines a `send` method which is linked to the `send` method of its connection. This send method is also used in the `[WorldServer](https://github.com/browserquest/BrowserQuest/blob/master/server/js/worldserver.js#L315)` to process outgoing queues which are arrays associating a message to a connectionID. Basically, any object of the server that needs to communicate with a client needs to have a connection object and use its `send` or `sendUTF8` method.
+The `Player` class which is linked to a `connection` (cf. [[IDs]]) defines a `send` method which is linked to the `send` method of its connection. This send method is also used in the [`WorldServer`](https://github.com/browserquest/BrowserQuest/blob/master/server/js/worldserver.js#L315) to process outgoing queues which are arrays associating a message to a connectionID. Basically, any object of the server that needs to communicate with a client needs to have a connection object and use its `send` or `sendUTF8` method.
 
 The listeners defined above should then process these messages.
 
