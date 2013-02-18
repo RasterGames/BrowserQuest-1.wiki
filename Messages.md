@@ -31,7 +31,7 @@ The `init` method associates the relevant information to the message (e.g. Equip
 The `serialize` method creates an array starting with the constant associated with the type of message and is followed by the relevant data.
 
 #### Client side
-The `[GameClient.handlers](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L14)` array associates to each message ID (cf. [shared/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js#L3) and above) a receive function.
+The [`GameClient.handlers`](https://github.com/browserquest/BrowserQuest/blob/master/client/js/gameclient.js#L14) array associates to each message ID (cf. [shared/gametypes.js](https://github.com/browserquest/BrowserQuest/blob/master/shared/js/gametypes.js#L3) and above) a receive function.
 
 e.g.:`GameClient.handlers[Types.Messages.EQUIP] = this.receiveEquipItem;`
 
