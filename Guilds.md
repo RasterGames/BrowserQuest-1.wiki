@@ -2,11 +2,11 @@ To add guilds to browser quest, the following modifications were made…
 
 ##Functionnalities
 Now, first things first here is how it works from the player's perspective. Every action of the guild is performed using the chat as a command line interface. Here is the list of commands (the dedicated piece of code is /client/game.js and tagged with `//#cli guilds`) :
-* **create** guildName: the user creates a new guild and joins it (if they have already a guild, they automatically leave it to join the created one);
-* **invite** playerName: the user invites player "playerName" to his/her guild (the user needs to see player playerName for them to receive the invite), the latter needs to answer the invite within 10 minutes using :
-* **guildjoin** yes / **guildjoin** no: accept or refuse an invitation;
-* **guild:** message: send a message to everyone in your guild at the same time;
-* **leaveguild**: leave your guild. 
+* **create** guildName → the user creates a new guild and joins it (if they have already a guild, they automatically leave it to join the created one);
+* **invite** playerName → the user invites player "playerName" to his/her guild (the user needs to see player playerName for them to receive the invite), the latter needs to answer the invite within 10 minutes using :
+* **guildjoin** yes / **guildjoin** no → accept or decline an invitation;
+* **guild:** message → send a message to everyone in your guild at the same time;
+* **leaveguild** → leave your guild. 
 The guilds come with a set of notifications about other member of your guild's actions.
 
 ##Implementation and notes
