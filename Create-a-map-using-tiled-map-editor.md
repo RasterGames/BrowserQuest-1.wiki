@@ -45,7 +45,7 @@ Each tile of each tilesheet in Tile Map Editor can be assigned a set of attribut
 
 **Tilesheet**: terrain tiles can have various properties (valueless attributes)
 * none : user can tread on the tile;
-* 'c' → closed(?): for walls and other sprites which block the player;
+* 'c' → collision: for walls and other sprites which block the player;
 * 'v' → visible(?): the user can share the tile with the object, but the object will remain visible over the player (typically used to allow the player to walk behind the top of the trees or houses).
 * 'length' → animated : animate using the X sprites on the right of the tilesheet (the beach waves for example)
 
