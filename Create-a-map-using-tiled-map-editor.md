@@ -1,11 +1,5 @@
 ## Intro
-The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/) v0.5.1. The output of this software is used in the [tools/maps section](https://github.com/browserquest/BrowserQuest/tree/master/tools/maps). At that time (and thus in the export scripy), the tmx file was "all XML" (or was chosen to be so to facilitate data processing). But files are really big and by default some of the element are filled with a binary blob. Tiled map editor can either generate (see software preferences):
-* XML (big files, interpreted by the export script);
-* XML w/ base64 blobs (not handled);
-* XML w/ base64 gzipped blobs (not handled);
-* XML w/ base64 zlib zipped blobs (not handled);
-* csv files (not handled).
-The gzipped versions can be 300 times smaller than their XML counterpart, yet to this day the only format handled is the all XML. Make sure the "saving" settings are right in order to be able to export the maps.
+The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/) v0.5.1. The output of this software is used in the [tools/maps section](https://github.com/browserquest/BrowserQuest/tree/master/tools/maps). At that time (and thus in the export scripy), the tmx file was "all XML" (or was chosen to be so to facilitate data processing). But now (from v0.8) a json file can be exported from tiled map editor, this file is the one used in the export process thanks to [gatekeeper](https://github.com/browserquest/BrowserQuest/tree/fb1618fee6fa2c29d25b45b65f97d5a2fdbb9624).
 
 ### Ids
 Once inside browserquest each tile can be identified either:
