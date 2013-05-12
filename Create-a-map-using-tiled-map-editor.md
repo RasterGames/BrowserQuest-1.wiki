@@ -1,6 +1,9 @@
 ## Intro
 The designers created the map using [Tiled Map Editor](http://www.mapeditor.org/) v0.5.1. The output of this software is used in the [tools/maps section](https://github.com/browserquest/BrowserQuest/tree/master/tools/maps). At that time (and thus in the export scripy), the tmx file was "all XML" (or was chosen to be so to facilitate data processing). But now (from v0.8) a json file can be exported from tiled map editor, this file is the one used in the export process thanks to [gatekeeper](https://github.com/browserquest/BrowserQuest/tree/fb1618fee6fa2c29d25b45b65f97d5a2fdbb9624).
 
+### Warning
+Copying and pasting items inside Tiled can cause inexplicable errors (even within the same file), you can try it, but if the resulting map is not working properly, consider recreating the pasted items before starting to debug browserquest.
+
 ### Ids
 Once inside browserquest each tile can be identified either:
 * by its (x,y) coordinates ;
