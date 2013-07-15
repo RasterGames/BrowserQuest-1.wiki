@@ -8,7 +8,7 @@ See `client/tests/chest.js` for an example.
 
 The following lines need to be added to the top of any unit test: 
 
-`var requirejs = require('requirejs'),
+```var requirejs = require('requirejs'),
     should = require('should'),
     sinon = require('sinon');
 var globals = new Object();
@@ -19,6 +19,6 @@ requirejs(['lib/class', '../../shared/js/gametypes'], function(_Class, _Types) {
     globals.Class = _Class;
     globals.Types = _Types;
     global.window = globals
-});`
+});```
 
 **TODO:** Add an explanation of the above code.
