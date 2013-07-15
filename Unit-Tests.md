@@ -6,9 +6,9 @@ See `client/tests/chest.js` for an example.
 
 ### Libraries
 
-[Mocha](http://visionmedia.github.io/mocha/) is used as the unit testing framework.
-[Should.js](https://github.com/visionmedia/should.js/) is used as the assertion framework.
-[Sinon.js](http://sinonjs.org/) is used for spies, stubs, and mocks.
+[Mocha](http://visionmedia.github.io/mocha/) is used as the unit testing framework.  
+[Should.js](https://github.com/visionmedia/should.js/) is used as the assertion framework.  
+[Sinon.js](http://sinonjs.org/) is used for spies, stubs, and mocks.  
 
 Please use the BDD style when writing Mocha tests.
 
