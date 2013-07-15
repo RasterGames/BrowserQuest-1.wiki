@@ -12,7 +12,7 @@ See `client/tests/chest.js` for an example.
 
 Please use the BDD style when writing Mocha tests.
 
-### Boilerplate
+### Writing Tests
 
 The following lines need to be added to the top of any unit test: 
 
@@ -46,3 +46,9 @@ In addition, the following code needs to be added underneath the `describe` stat
     }); 
 
 Replace `<ClassName>` with the class that you are testing, and <FileName> with the filename you are testing, without the `.js` extension
+
+### Running Tests
+
+To run the entire test suite, run `make test` from the root of the project. This will run both the client and server tests.  
+
+To watch a set of tests for changes, run `mocha -w` from the `client` or `server` directory.
