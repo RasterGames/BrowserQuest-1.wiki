@@ -29,6 +29,7 @@ These guides are probably not exhaustive and should probably be extended
 * [[Add a Non Playing Character|How to add a Non Playing Character]] - add a (non roaming) NPC;
 * [[Add a persona|How to add a persona]] - add a persona to the game (under the form of an armor);
 * [[Add an achievement|How to add an achievement]] - add an [[achievement|Achievements]] to the game.
+* [Add a unit test](https://github.com/browserquest/BrowserQuest/wiki/Unit-Tests) - add a unit test to the game;
 
 ## Overview
 * [[The Client Bootstrap Process]] - Info about what happens when the browser loads the game client.
