@@ -16,20 +16,16 @@ Please use the BDD style when writing Mocha tests.
 
 The following lines need to be added to the top of any unit test: 
 
-    var requirejs = require('requirejs'),
-        should = require('should'),
-        sinon = require('sinon');
-    var globals = new Object();
+    load_boilerplate = require('../boilerplate.js');
+    eval(load_boilerplate());
 
-    requirejs.config({nodeRequire: require, baseUrl: 'js/'});
+Explanation:
 
-    requirejs(['lib/class', '../../shared/js/gametypes'], function(_Class, _Types) {
-        globals.Class = _Class;
-        globals.Types = _Types;
-        global.window = globals
-    });
+`load_boilerplate = require('../boilerplate.js');`  
+This line loads the load_boilerplate function, which returns the text from shared/js/test_bootstrap.js.
 
-**TODO:** Add an explanation of the above code.
+`eval(load_boilerplate())`  
+This line executes the load_boilerplate function, and runs the returned string through `eval`. Since the eval'd text affects the context it is executed in, it has to be eval'd and not require'd.
 
 In addition, the following code needs to be added underneath the `describe` statement:
 
