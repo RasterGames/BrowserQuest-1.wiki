@@ -1,3 +1,5 @@
+**Update: this tutorial is no longer relevant to this current BrowserQuest fork. It may work with minimal changes for deploying the original Mozilla release of BrowserQuest.**
+
 I'm fairly new to all of this and after a bit of looking around and messing with stuff, I managed to get vanilla BrowserQuest installed and working fine on Amazon EC2 hosting. You can try this yourself for free since Amazon doesn't charge for low-tier instances. These directions are for an absolute novice and there are probably much better methods. Chances are if you're reading this, you probably don't need this help, but I wanted to create this just in case there was another person lost like me.  
 
 ## Part One:
