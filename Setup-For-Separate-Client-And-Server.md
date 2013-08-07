@@ -8,10 +8,12 @@ Node.js backend setup
 
 Getting the backend server up and running is pretty easy. You need to have the following installed:
 
-* Node.js (**v0.8.8** works, v0.6.x series should work, other versions are unknown - let us know if you test them!)
-* gcc-c++
-* GNU make
-* zlib-devel  <-- this is the Fedora/RHEL package name, others may be slightly different
+* Node.js ← Versions 0.8.x-0.10.x work. Do not use 0.6.x, it does not work.
+* gcc-c++ ← optional. Not needed on windows.
+* GNU make ← optional. Not needed on windows.
+* Memcached ← optional. This is needed to enable metrics.
+* zlib-devel ← this is the Fedora/RHEL package name, others may be sightly different. Not needed on windows.
+* [Redis server](http://redis.io/topics/quickstart) ← this is needed for the game to connect to the backend database.
 
 Clone the git repo:
 
