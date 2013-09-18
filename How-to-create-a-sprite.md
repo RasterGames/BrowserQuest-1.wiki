@@ -14,9 +14,8 @@ e.g.: item-rosettastone.png, epigraphist.png, librarian.png, etc.
 ## Define the rendering of the sprite
 This should be done by creating a .json file with the same name as the sprite in the folder [client/sprites](https://github.com/browserquest/BrowserQuest/tree/master/client/sprites). In our example, our sprite was called « item-rosettastone.png » we will thus call it « item-rosettastone.json ».
 The content of this file is as follows…
-file:///home/loizbek/Documents/travail/projets/JANUS/_ressources/sprites-documentation.png
 
-![The example of the cake]()
+![The example of the cake](https://f.cloud.github.com/assets/3218235/1164886/cf8ed9ca-2061-11e3-8ad4-6bdf95d77a18.png)
 The content of the file is pretty straightforward, except the offset. The image produced will be put on a tile [[on the map|Create a map using Tiled Map Editor]]. The "row" will indicate the row (0: first, 1: second) whose top left corner will be put on the top left corner of the tile it is associated with. For sprites bigger than a tile, it is therefore necessary to specify an offset to know where is situated the tile supporting the item. The offset will tell how many pixels and in which direction the whole row should be moved. This tile will be the one the user will have to loot in order to collect the object (active tile in the above figure).
 
 ## Add it to the list of sprites
