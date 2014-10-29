@@ -34,6 +34,11 @@ Add your mob in client/js/mobs.js
 note on isAffressive:
 It's does'nt work while the mob is moving, only when idle.
 
+### Add to client/entityfactory
+
+### Add to server/properties
+
+
 ### Add it to the map
 There are two ways to add mobs to the map :
 * Create a new mob area, set:
