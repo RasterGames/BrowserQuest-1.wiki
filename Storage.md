@@ -14,7 +14,7 @@ Properties
   * `achievements` -- `[object]`An object containing information about the player's achievements
       * `unlocked` -- `[array]`An array of unlocked achievement IDs
       * `ratCount` -- `[number]`An accumulator of the number of rats the player has killed
-      * `ratCount` -- `[number]`An accumulator of the number of skeletons the player has killed
+      * `skeletonCount` -- `[number]`An accumulator of the number of skeletons the player has killed
       * `totalKills` -- `[number]`An accumulator of the total kills of the player
       * `totalDmg` -- `[number]`An accumulator of the total damage the player has taken
       * `totalRevives` -- `[number]`An accumulator of the number of times the player has revived
