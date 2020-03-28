@@ -41,7 +41,7 @@ The map editor uses tilesheets to associate with every tile you select a certain
 * [client/img/1/tilesheet.png](https://github.com/browserquest/BrowserQuest/blob/master/client/img/1/tilesheet.png) → relative path: ../../../client/img/1/tilesheet.png
 Whereas mobset is not necessary (yet see below the use of the 'entities' layer), it is crucial that the tilesheet (called tilesheet) is indeed the same as the one in the above directory.
 
-###Tile properties
+### Tile properties
 Each tile of each tilesheet in Tile Map Editor can be assigned a set of attributes. Depending on the concerned tilesheet, the set of attributes is different. Tiled, does not seem to apply attributes to a set of tiles in a way that is interpretable to BrowserQuest. Some quick and dirty scripts have been created to help with that, see [tools/maps/pre_processmap.js](https://github.com/browserquest/BrowserQuest/blob/master/tools/maps/pre_processmap.js).
 
 **Mobset**: Whether they are NPC or items, every tile in the mobset is assigned a "type" property. The name will be reused afterwards in the code to define the sprite associated and the properties of the object (NPC or item).
